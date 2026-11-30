@@ -1,34 +1,51 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-11-29T16:20:13.811Z
+# Actualizado: 2026-11-30T20:19:32.519Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
 BADFISH BIG COMBAT 40, 50gr | $2.690 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-40-50gr/
+BADFISH Caña BAD AJING BAJS 18UL 1-7 | $29.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-1-7/
+BADFISH Caña BAD AJING BAJS 18UL 2-10g | $29.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-2-10g/
 BADFISH Caña BAD AJING BAJS 18UL 3-12 | $29.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-3-12/
 BADFISH Caña BAD AJING BAJS 19UL 3-12 g | $29.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-19ul-3-12-g/
 BADFISH Caña BAD AJING BAJS 19UL 5-15 g | $29.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-19ul-5-15-g/
+BADFISH Caña BLUE ROCK S792M/HR 2.4m | $59.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-blue-rock-s792m-hr-2-4m/
+BADFISH Caña BLUE ROCK singature S792M/HR 2.4m | $89.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-blue-rock-singature-s792m-hr-2-4m/
 BADFISH caña Chacao Popping Rods 30-80g | $69.000 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-chacao-popping-rods-30-80g/
 BADFISH caña Graphite ELITE 10-32 g | $109.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-elite-10-32-g/
 BADFISH caña GRAPHITE JIGGING - 200g | $69.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-jigging-200g/
 BADFISH caña GRAPHITE JIGGING LITE - 150 g | $69.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-jigging-lite-150-g/
 BADFISH caña Graphite Slow S562 30-300g | $79.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-slow-s562-30-300g/
+BADFISH Caña NIMBUS 106H 3.20 50-120g Baitcasting | $159.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/
+BADFISH Caña NIMBUS 110H 3.30 25-110g | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-110h-3-30-25-110g/
 BADFISH Caña NIMBUS 2000nss-110MH 3,06 m -8-40g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/
+BADFISH Caña NIMBUS NSS-110MH 3,06m - 20-80 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/
 BADFISH Caña NIMBUS NSS-110MH 3,06m, 15-50 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100mh-315mt-15-50/
+BADFISH Caña NIMBUS NSS-110MH 3,06m, 15-60 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/
+BADFISH Caña NIMBUS NSS-96MH 2,90m, 20-60 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-60/
+BADFISH Caña NIMBUS NSS-96MH 2,90m, 20-80 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-80/
 BADFISH Caña NIMBUS profesional series 3.30 - 50-120g | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-singature-3-30-50-120g/
 BADFISH Caña NIMBUS PROFESSIONAL SERIES  3,30mt,  40-100gr | $139.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-110mh-330mt-40-100gr/
 BADFISH Caña NIMBUS PROFESSIONAL SERIES  3,60mt, 40-120gr | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-120mh-360mt-40-120gr/
 BADFISH Caña NIMBUS PROFESSIONAL SINGATURE 3.60 - 50-120g | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-singature-3-60-50-120g/
 BADFISH Caña NIMBUS SHORE JIGGING 3.30 50-120 | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-shore-jigging-3-30-50-120/
 BADFISH Caña NIMBUS SHORE JIGGING 3.60 50-120 | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-shore-jigging-3-60-50-120/
+BADFISH Caña SHORE CAST 100MH 3m 15-60 | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-60-3mts/
+BADFISH Caña SHORE CAST 100MH 3m, 20-80g | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-20-80gr/
+BADFISH Caña SHORE CAST 100MH 3mts, 15-50 | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-50/
+BADFISH Caña SHORE CAST 110MH 3.30m, 50-120gr | $49.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-3-30-m-50-100gr/
 BADFISH Caña SHORE CAST 2,1m,  10-30gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70ml-10-30gr/
 BADFISH Caña SHORE CAST 2,1m, 5-15gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-21m-5-15gr/
 BADFISH Caña SHORE CAST 2,1m, 5-20gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-21m-5-20gr/
 BADFISH Caña SHORE CAST 2,4m 15-50gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-80mh-15-50gr/
+BADFISH Caña SHORE CAST 2,7m, 15-50gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90m-15-50gr/
+BADFISH Caña SHORE CAST 2,7m, 15-60gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90mh-15-60gr/
 BADFISH Caña SHORE CAST 2,7m, 20-80gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-27m-20-80gr/
 BADFISH Caña SHORE CAST 2.1m 15-50gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-15-50gr/
 BADFISH Caña SHORE CAST 3mts,  10-42gr | $49.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100m-10-42gr/
+BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-80gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/
 BADFISH caña Shore MASTER 20-80 g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-master-20-80-g/
 BADFISH Chucao ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-chucao-assassin-5-9-gr/
 BADFISH Crank Assassin 3.5gr, Floating | $5.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-crank-assassin-3-5gr-floating/
@@ -118,7 +135,6 @@ GOMEXUS REEL STAND R6 48mm Smoke | $13.436 | Carretes | https://bluefishing.cl/p
 Jighead  Chebraska,Cabeza de plomo 22, 24, 26 y 28g | $1.600 | Anzuelos | https://bluefishing.cl/producto/jighead-chebraskacabeza-de-plomo-22-24-26-y-28g/
 Jighead DECOY SV-45 SLIDE BOMB | $4.990 | Anzuelos | https://bluefishing.cl/producto/jighead-decoy-sv-45-slide-bomb/
 JOF Multifilamento JOF X8 | $12.990 | Lineas | https://bluefishing.cl/producto/jof-multifilamento-jof-x8/
-MAGBITE Vinilo BOOTY SHAKE 2.5″ | $4.990 | Marcas > MAGBITE | https://bluefishing.cl/producto/magbite-vinilo-booty-shake-2-5/
 MAGBITE Vinilo SNATCH BITE SHAD 4 | $5.990 | Marcas > MAGBITE | https://bluefishing.cl/producto/magbite-vinilo-snatch-bite-shad-4/
 MAGBITE Vinilo STAN  2 | $4.990 | Marcas > MAGBITE | https://bluefishing.cl/producto/magbite-vinilo-stan-2/
 MAGBITE Vinilo TAKOASHI IPPON Mini  2.8″ | $5.990 | Marcas > MAGBITE | https://bluefishing.cl/producto/magbite-vinilo-takoashi-ippon-mini-2-8/

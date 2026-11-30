@@ -145,6 +145,86 @@
     "source_hash": "2a79cd0df43461b119891f21697a52bcca71224f45f7960b77ac786e662257af",
     "updated_at": "2026-11-17T17:26:50.188Z"
   },
+  "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-1-7/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-1-7/",
+    "product_name": "BADFISH Caña BAD AJING BAJS 18UL 1-7",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$29.990",
+    "target_species": [],
+    "water_type": [
+      "mar",
+      "río"
+    ],
+    "fishing_position": [],
+    "technique": [
+      "ajing/light game"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "1-7g",
+      "length": "1.8m",
+      "power": "UL"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar, río",
+      "Técnica (categoría/nombre + descripción): ajing/light game",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.4,
+    "extraction_method": "heuristic",
+    "needs_review": true,
+    "review_reasons": [
+      "producto marcado mar y río a la vez"
+    ],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-1-7/",
+    "source_hash": "51c8874a25f7016739d8e3900c0788542d45c62078454eb00af2a63d7ad98daa",
+    "updated_at": "2026-11-30T20:19:32.642Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-2-10g/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-2-10g/",
+    "product_name": "BADFISH Caña BAD AJING BAJS 18UL 2-10g",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$29.990",
+    "target_species": [],
+    "water_type": [
+      "mar",
+      "río"
+    ],
+    "fishing_position": [],
+    "technique": [
+      "ajing/light game"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "2-10g",
+      "length": "1.8m",
+      "power": "UL"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar, río",
+      "Técnica (categoría/nombre + descripción): ajing/light game",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.4,
+    "extraction_method": "heuristic",
+    "needs_review": true,
+    "review_reasons": [
+      "producto marcado mar y río a la vez"
+    ],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-2-10g/",
+    "source_hash": "b34c2e21df22e0cc0c08ad665c93ddf8f4bd93e3653e9982318df88ab0f23dd2",
+    "updated_at": "2026-11-30T20:19:32.743Z"
+  },
   "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-3-12/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-18ul-3-12/",
     "product_name": "BADFISH Caña BAD AJING BAJS 18UL 3-12",
@@ -268,6 +348,84 @@
     "source_url": "https://bluefishing.cl/producto/badfish-cana-bad-ajing-bajs-19ul-5-15-g/",
     "source_hash": "eb24cd78f74e8337a5af39b602a4a67a03017283067a79097c8049cd434d6ab8",
     "updated_at": "2026-11-28T16:14:18.767Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-blue-rock-s792m-hr-2-4m/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-blue-rock-s792m-hr-2-4m/",
+    "product_name": "BADFISH Caña BLUE ROCK S792M/HR 2.4m",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$59.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "roca"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "5-30g",
+      "length": "2.4m",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-blue-rock-s792m-hr-2-4m/",
+    "source_hash": "f8ae1e8493334437ed496f712f251a3694dd42c68c5a17340c22e68bade44264",
+    "updated_at": "2026-11-30T20:19:32.844Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-blue-rock-singature-s792m-hr-2-4m/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-blue-rock-singature-s792m-hr-2-4m/",
+    "product_name": "BADFISH Caña BLUE ROCK singature S792M/HR 2.4m",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$89.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "roca"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "5-30g",
+      "length": "2.4m",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-blue-rock-singature-s792m-hr-2-4m/",
+    "source_hash": "96f6b31d0f5d20df4421e47119b57c4b09521a939260c87e1bfd5d3adf4256e8",
+    "updated_at": "2026-11-30T20:19:32.945Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-chacao-popping-rods-30-80g/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-chacao-popping-rods-30-80g/",
@@ -460,6 +618,267 @@
     "source_url": "https://bluefishing.cl/producto/badfish-cana-graphite-slow-s562-30-300g/",
     "source_hash": "db3c2599c66641cf06a18aa733e6828728c7884d4c208704ccbfc9ab87f32358",
     "updated_at": "2026-11-17T17:26:51.103Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/",
+    "product_name": "BADFISH Caña NIMBUS 106H 3.20 50-120g Baitcasting",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$159.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "baitcasting"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "50-120g",
+      "length": "3.20m",
+      "power": "H",
+      "rod_setup": "baitcasting"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (categoría/nombre + descripción): baitcasting",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/",
+    "source_hash": "301cb62d9571ade5f8e864289462fb8dbe8b69c78d79bf7e642c0070f3eb4bcf",
+    "updated_at": "2026-11-30T20:19:33.046Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-nimbus-110h-3-30-25-110g/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-110h-3-30-25-110g/",
+    "product_name": "BADFISH Caña NIMBUS 110H 3.30 25-110g",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$149.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "25-110g",
+      "length": "3.30m",
+      "power": "H",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-110h-3-30-25-110g/",
+    "source_hash": "4ec89770dd992296ea55ae4e2cfd73d0487ae7b63868f0fb1954431e80bec8c9",
+    "updated_at": "2026-11-30T20:19:33.147Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/",
+    "product_name": "BADFISH Caña NIMBUS NSS-110MH 3,06m, 15-60",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$129.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "15-60g",
+      "length": "3.06m",
+      "power": "MH",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/",
+    "source_hash": "0d8757b822a74586f212643708c629264738c310f6ad19307857b5ebce196f23",
+    "updated_at": "2026-11-30T20:19:33.348Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/",
+    "product_name": "BADFISH Caña NIMBUS NSS-110MH 3,06m | 20-80",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$129.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "20-80g",
+      "length": "3.06m",
+      "power": "MH",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/",
+    "source_hash": "effadec49d077f28baa59595b863c4ee55d3513e0a335f7d2bdf942c8bd690f5",
+    "updated_at": "2026-11-30T20:19:33.248Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-60/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-60/",
+    "product_name": "BADFISH Caña NIMBUS NSS-96MH 2,90m, 20-60",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$129.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "roca"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "20-60g",
+      "length": "2.90m",
+      "power": "MH",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-60/",
+    "source_hash": "f54c0e93f629c57644d61aaaa6ee54c7564d07a5e2d5cc0d290b960ab4703f96",
+    "updated_at": "2026-11-30T20:19:33.449Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-80/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-80/",
+    "product_name": "BADFISH Caña NIMBUS NSS-96MH 2,90m, 20-80",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$129.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "roca"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "20-80g",
+      "length": "2.90m",
+      "power": "MH",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-80/",
+    "source_hash": "348081e93ca3e700b176ba0dfa180e67c322e1f04036da6e2dc748e3cca368ef",
+    "updated_at": "2026-11-30T20:19:33.550Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/",
@@ -920,6 +1339,48 @@
     "source_hash": "f29d855553793fee6f4898757b1b6d7644c1a4a95378dfc9ba24240fe60272f3",
     "updated_at": "2026-11-28T16:14:19.069Z"
   },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-3-30-m-50-100gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-3-30-m-50-100gr/",
+    "product_name": "BADFISH Caña SHORE CAST 110MH 3.30m, 50-120gr",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$49.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "50-120g",
+      "length": "3.30m",
+      "power": "MH"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-3-30-m-50-100gr/",
+    "source_hash": "81ccba5920933065715c51af80d79408b8734161a24589c032bbdefb67458d8c",
+    "updated_at": "2026-11-30T20:19:33.961Z"
+  },
   "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100m-10-42gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100m-10-42gr/",
     "product_name": "BADFISH Caña SHORE CAST 3mts, 10-42gr",
@@ -961,6 +1422,135 @@
     "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100m-10-42gr/",
     "source_hash": "00006322bff014bf72aa2fcf61285ef747ddad08902ae4f52ec5f316efb140d0",
     "updated_at": "2026-11-17T17:26:52.616Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-50/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-50/",
+    "product_name": "BADFISH Caña SHORE CAST 100MH 3mts, 15-50",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [],
+    "water_type": [
+      "mar",
+      "río"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "baitcasting"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "15-50g",
+      "length": "3m",
+      "power": "MH",
+      "rod_setup": "baitcasting"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar, río",
+      "Técnica (descripción): baitcasting",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.4,
+    "extraction_method": "heuristic",
+    "needs_review": true,
+    "review_reasons": [
+      "producto marcado mar y río a la vez"
+    ],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-50/",
+    "source_hash": "2155d999290bf3d9ba8ccfe5925c956b0d6deeb976b6add25e1cc8b7164d3e05",
+    "updated_at": "2026-11-30T20:19:33.860Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-60-3mts/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-60-3mts/",
+    "product_name": "BADFISH Caña SHORE CAST 100MH 3m 15-60",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "baitcasting"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "15-60g",
+      "length": "3m",
+      "power": "MH",
+      "rod_setup": "baitcasting"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): baitcasting",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-15-60-3mts/",
+    "source_hash": "93d25f792a60705242a97342fe9e182a3798b807f5a1900e0736212f460c5196",
+    "updated_at": "2026-11-30T20:19:33.658Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-20-80gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-20-80gr/",
+    "product_name": "BADFISH Caña SHORE CAST 100MH 3m, 20-80g",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "baitcasting"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "20-80g",
+      "length": "3m",
+      "power": "MH",
+      "rod_setup": "baitcasting"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): baitcasting",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100mh-20-80gr/",
+    "source_hash": "f3dea4c51da8f953472128d296fb59f6328feb55ac515e9f327206c768d17c27",
+    "updated_at": "2026-11-30T20:19:33.759Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-15-50gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-15-50gr/",
@@ -1087,6 +1677,130 @@
     "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-80mh-15-50gr/",
     "source_hash": "e16a648b57d1d4e98d850a36b77cd6c1bd798d1aebcea7b47c2b59829fcaf9f7",
     "updated_at": "2026-11-17T17:26:52.314Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90m-15-50gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90m-15-50gr/",
+    "product_name": "BADFISH Caña SHORE CAST 2,7m, 15-50gr",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "baitcasting"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "15-50g",
+      "length": "2.7m",
+      "power": "M",
+      "rod_setup": "baitcasting"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): baitcasting",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90m-15-50gr/",
+    "source_hash": "da003f2be90f76d6b63c13607578c756cf293ffe80e74dfb22207a67e0a06ba4",
+    "updated_at": "2026-11-30T20:19:34.062Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90mh-15-60gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90mh-15-60gr/",
+    "product_name": "BADFISH Caña SHORE CAST 2,7m, 15-60gr",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "baitcasting"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "15-60g",
+      "length": "2.7m",
+      "power": "MH",
+      "rod_setup": "baitcasting"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): baitcasting",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90mh-15-60gr/",
+    "source_hash": "04c33837ecedd63723147d1ee8908496a45c709497871f94d314a7dcebaaec64",
+    "updated_at": "2026-11-30T20:19:34.162Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/",
+    "product_name": "BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-80gr",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "20-80g",
+      "length": "2.90m",
+      "power": "MH",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/",
+    "source_hash": "24b0ef74510865e132d705cfb8787adcec35d2170cc5713544cf1515339443f8",
+    "updated_at": "2026-11-30T20:19:34.263Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-shore-master-20-80-g/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-master-20-80-g/",
@@ -4057,37 +4771,6 @@
     "source_url": "https://bluefishing.cl/producto/jof-multifilamento-jof-x8/",
     "source_hash": "103dfc7025346d9b370dcce757517d62de605d99376eaa80486d9de9d66f5b3e",
     "updated_at": "2026-11-17T17:27:01.891Z"
-  },
-  "https://bluefishing.cl/producto/magbite-vinilo-booty-shake-2-5/": {
-    "product_url": "https://bluefishing.cl/producto/magbite-vinilo-booty-shake-2-5/",
-    "product_name": "MAGBITE Vinilo BOOTY SHAKE 2.5″",
-    "product_type": "señuelo",
-    "brand": "unknown",
-    "price": "$4.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "lure_type": "soft_bait"
-    },
-    "evidence": [
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.2,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/magbite-vinilo-booty-shake-2-5/",
-    "source_hash": "d6583ce50f25c868885d6973c3d43598c2ffb95ae7a9f9747391a20417cb2db8",
-    "updated_at": "2026-11-17T17:27:01.995Z"
   },
   "https://bluefishing.cl/producto/magbite-vinilo-snatch-bite-shad-4/": {
     "product_url": "https://bluefishing.cl/producto/magbite-vinilo-snatch-bite-shad-4/",
