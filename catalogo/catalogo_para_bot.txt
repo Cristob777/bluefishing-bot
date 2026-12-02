@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-11-30T20:19:32.519Z
+# Actualizado: 2026-12-02T04:36:34.177Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -18,6 +18,7 @@ BADFISH caña Graphite ELITE 10-32 g | $109.990 | Marcas > BADFISH | https://blu
 BADFISH caña GRAPHITE JIGGING - 200g | $69.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-jigging-200g/
 BADFISH caña GRAPHITE JIGGING LITE - 150 g | $69.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-jigging-lite-150-g/
 BADFISH caña Graphite Slow S562 30-300g | $79.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-slow-s562-30-300g/
+BADFISH Caña HIRAMASA Popping S85MH 2.7m | $169.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/
 BADFISH Caña NIMBUS 106H 3.20 50-120g Baitcasting | $159.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/
 BADFISH Caña NIMBUS 110H 3.30 25-110g | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-110h-3-30-25-110g/
 BADFISH Caña NIMBUS 2000nss-110MH 3,06 m -8-40g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/
@@ -45,6 +46,7 @@ BADFISH Caña SHORE CAST 2,7m, 15-60gr | $39.990 | Marcas > BADFISH | https://bl
 BADFISH Caña SHORE CAST 2,7m, 20-80gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-27m-20-80gr/
 BADFISH Caña SHORE CAST 2.1m 15-50gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-15-50gr/
 BADFISH Caña SHORE CAST 3mts,  10-42gr | $49.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100m-10-42gr/
+BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-60gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-60gr/
 BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-80gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/
 BADFISH caña Shore MASTER 20-80 g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-master-20-80-g/
 BADFISH Chucao ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-chucao-assassin-5-9-gr/
@@ -258,6 +260,7 @@ TSURINOYA Caña MYSTERY 902MHS | $89.990 | Cañas | https://bluefishing.cl/produ
 TSURINOYA Caña MYSTERY 962MHS | $99.990 | Cañas | https://bluefishing.cl/producto/tsurinoya-cana-mystery-962mhs/
 TSURINOYA Caña Seriola Jigging, 250 gr | $99.990 | Cañas | https://bluefishing.cl/producto/tsurinoya-cana-seriola-jigging-250-gr/
 TSURINOYA Carrete de pesca DARK WOLF DF-50L | $99.990 | Carretes > Baitcasting | https://bluefishing.cl/producto/tsurinoya-carrete-de-pesca-dark-wolf-df-50l/
+TSURINOYA Carrete METIS 1000 | $39.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-metis-1000/
 TSURINOYA Carrete METIS 2000 | $44.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-metis-2000/
 TSURINOYA Carrete METIS 4000 | $44.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-metis-4000/
 TSURINOYA Carrete NANO 4000-5000 | $59.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-nano-4000-5000/
@@ -268,7 +271,8 @@ TSURINOYA Señuelo Chilean Assassin 110F-20,5g | $8.990 | Señuelos | https://bl
 TSURINOYA Señuelo Chilean Assassin 110S | $8.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-chilean-assassin-110s/
 TSURINOYA Señuelo DW125 – WIZARD 110S | $7.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-dw125-wizard-110s/
 TSURINOYA señuelo DW131, 20 gr, sinking | $9.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-tail-spin-24gr/
-TSURINOYA Señuelo DW75  8.9g | $5.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-dw75-8-9g/
+TSURINOYA Señuelo DW67 – 60S | $5.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-dw67-60s/
+TSURINOYA Señuelo DW75 8.9g | $5.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-dw75-8-9g/
 TSURINOYA Señuelo Intruder 60s 6.5g DW107 | $5.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-intruder-60s-6-5g-dw107/
 TSURINOYA Señuelo LANCE 125HS – DW152 | $8.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-lance-125hs-dw152/
 TSURINOYA Señuelo LENGUADO 140S | $12.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-lenguado-140s/

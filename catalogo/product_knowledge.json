@@ -619,6 +619,47 @@
     "source_hash": "db3c2599c66641cf06a18aa733e6828728c7884d4c208704ccbfc9ab87f32358",
     "updated_at": "2026-11-17T17:26:51.103Z"
   },
+  "https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/",
+    "product_name": "BADFISH Caña HIRAMASA Popping S85MH 2.7m",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$169.990",
+    "target_species": [
+      "hiramasa"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [
+      "popping",
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "40-150g",
+      "length": "2.7m",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (categoría/nombre + descripción): popping, spinning",
+      "Especie (categoría/nombre + descripción): hiramasa",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/",
+    "source_hash": "01cd0b7d20ba80563ec0241ba7fd39b4787279db93cc30a8609c1e0407e9789f",
+    "updated_at": "2026-12-02T04:36:34.296Z"
+  },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/",
     "product_name": "BADFISH Caña NIMBUS 106H 3.20 50-120g Baitcasting",
@@ -1761,6 +1802,51 @@
     "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90mh-15-60gr/",
     "source_hash": "04c33837ecedd63723147d1ee8908496a45c709497871f94d314a7dcebaaec64",
     "updated_at": "2026-11-30T20:19:34.162Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-60gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-60gr/",
+    "product_name": "BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-60gr",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "playa"
+    ],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "20-60g",
+      "length": "2.90m",
+      "power": "MH",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-60gr/",
+    "source_hash": "df715b32b377cd21b7278bfcb8785ef4bb7c4c12d32ebce4cc7eff788fdda8c0",
+    "updated_at": "2026-12-02T04:36:34.397Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/",
@@ -8777,6 +8863,50 @@
     "source_hash": "6f11bc5485a08e22f8f363124c400f330bc44dfc306d066d28fedf27f70d1026",
     "updated_at": "2026-11-17T17:27:14.394Z"
   },
+  "https://bluefishing.cl/producto/tsurinoya-carrete-metis-1000/": {
+    "product_url": "https://bluefishing.cl/producto/tsurinoya-carrete-metis-1000/",
+    "product_name": "TSURINOYA Carrete METIS 1000",
+    "product_type": "carrete",
+    "brand": "TSURINOYA",
+    "price": "$39.990",
+    "target_species": [
+      "trucha"
+    ],
+    "water_type": [
+      "río"
+    ],
+    "fishing_position": [
+      "roca"
+    ],
+    "technique": [
+      "spinning",
+      "jigging"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "198g",
+      "size": "1000",
+      "gear_ratio": "2:1",
+      "max_drag_kg": "4"
+    },
+    "evidence": [
+      "Agua (descripción): río",
+      "Técnica (categoría/nombre + descripción): spinning, jigging",
+      "Especie (descripción): trucha",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.45,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/tsurinoya-carrete-metis-1000/",
+    "source_hash": "99873c559ddd051b47075c057211324265dac09048f907837633d76bc56e5a6d",
+    "updated_at": "2026-12-02T04:36:34.501Z"
+  },
   "https://bluefishing.cl/producto/tsurinoya-carrete-metis-2000/": {
     "product_url": "https://bluefishing.cl/producto/tsurinoya-carrete-metis-2000/",
     "product_name": "TSURINOYA Carrete METIS 2000",
@@ -9163,6 +9293,44 @@
     "source_hash": "b625b66c9f38f4ba2565364893774024472980e71890acf60f444d987aa60e1b",
     "updated_at": "2026-11-17T17:27:15.101Z"
   },
+  "https://bluefishing.cl/producto/tsurinoya-senuelo-dw67-60s/": {
+    "product_url": "https://bluefishing.cl/producto/tsurinoya-senuelo-dw67-60s/",
+    "product_name": "TSURINOYA Señuelo DW67 – 60S",
+    "product_type": "señuelo",
+    "brand": "TSURINOYA",
+    "price": "$5.990",
+    "target_species": [
+      "trucha",
+      "róbalo",
+      "salmón"
+    ],
+    "water_type": [
+      "río"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "action_type": "sinking",
+      "lure_type": "minnow"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): río",
+      "Especie (categoría/nombre + descripción): trucha, róbalo, salmón",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/tsurinoya-senuelo-dw67-60s/",
+    "source_hash": "3b9d50c6af10e6fdae6652d2064a9cc707209ebe1eae65b65821d4fe0e38e4e3",
+    "updated_at": "2026-12-02T04:36:34.601Z"
+  },
   "https://bluefishing.cl/producto/tsurinoya-senuelo-dw75-8-9g/": {
     "product_url": "https://bluefishing.cl/producto/tsurinoya-senuelo-dw75-8-9g/",
     "product_name": "TSURINOYA Señuelo DW75 8.9g",
@@ -9196,8 +9364,8 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/tsurinoya-senuelo-dw75-8-9g/",
-    "source_hash": "1ec7508ec7b27564ff1faacb236febcf5b8546a007507b52593ef4a3c615c6c6",
-    "updated_at": "2026-11-17T17:27:15.603Z"
+    "source_hash": "341d753411bc5e286875609b74b218a60b815d70d262c7e1a309993783799daa",
+    "updated_at": "2026-12-02T04:36:34.702Z"
   },
   "https://bluefishing.cl/producto/tsurinoya-senuelo-intruder-60s-6-5g-dw107/": {
     "product_url": "https://bluefishing.cl/producto/tsurinoya-senuelo-intruder-60s-6-5g-dw107/",
@@ -9232,8 +9400,8 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/tsurinoya-senuelo-intruder-60s-6-5g-dw107/",
-    "source_hash": "0b84e176ef6b6a5aa09b8e0cbc02e1b7e7595c6c7c79314a562d05502557e912",
-    "updated_at": "2026-11-17T17:27:15.704Z"
+    "source_hash": "068e32f3ae004fddf5bade2cf731ea1986b2d9e60a27e28d1c346a3e1f34d0eb",
+    "updated_at": "2026-12-02T04:36:34.803Z"
   },
   "https://bluefishing.cl/producto/tsurinoya-senuelo-lance-125hs-dw152/": {
     "product_url": "https://bluefishing.cl/producto/tsurinoya-senuelo-lance-125hs-dw152/",
