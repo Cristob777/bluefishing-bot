@@ -621,7 +621,7 @@
   },
   "https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/",
-    "product_name": "BADFISH Caña HIRAMASA Popping S85MH 2.7m",
+    "product_name": "BADFISH Caña HIRAMASA Popping S85MH 2.57m",
     "product_type": "caña",
     "brand": "BADFISH",
     "price": "$169.990",
@@ -641,7 +641,8 @@
     "verified_notes": "",
     "extra": {
       "weight_range": "40-150g",
-      "length": "2.7m",
+      "length": "2.57m",
+      "power": "M",
       "rod_setup": "spinning"
     },
     "evidence": [
@@ -657,8 +658,8 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/",
-    "source_hash": "01cd0b7d20ba80563ec0241ba7fd39b4787279db93cc30a8609c1e0407e9789f",
-    "updated_at": "2026-12-02T04:36:34.296Z"
+    "source_hash": "803a7feecdddb77b1daac1b7bdd0c54f924217f96ae619fd576d6c66d2381b1e",
+    "updated_at": "2026-12-03T09:08:25.729Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/",
@@ -3667,43 +3668,6 @@
     "source_url": "https://bluefishing.cl/producto/daiwa-carrete-fuego-lt-3000/",
     "source_hash": "b9c5e03b90ec08a3a3ba639372375064838975a157438d5ee86aa2da27ce32d6",
     "updated_at": "2026-11-17T17:26:57.757Z"
-  },
-  "https://bluefishing.cl/producto/daiwa-carrete-fuego-lt-5000d-c/": {
-    "product_url": "https://bluefishing.cl/producto/daiwa-carrete-fuego-lt-5000d-c/",
-    "product_name": "DAIWA CARRETE FUEGO LT 5000D -C",
-    "product_type": "carrete",
-    "brand": "DAIWA",
-    "price": "$189.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [
-      "spinning"
-    ],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_grams": "235g",
-      "size": "3000",
-      "gear_ratio": "5.2:1",
-      "max_drag_kg": "12"
-    },
-    "evidence": [
-      "Técnica (categoría/nombre): spinning",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.4,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/daiwa-carrete-fuego-lt-5000d-c/",
-    "source_hash": "725e529e647c4489e00fbc06b3d3c1a0d0889f6ce17c09cbc1dcfe97892d92fe",
-    "updated_at": "2026-11-17T17:26:57.858Z"
   },
   "https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/": {
     "product_url": "https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/",

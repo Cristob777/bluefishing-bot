@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-02T04:36:34.177Z
+# Actualizado: 2026-12-03T09:08:25.585Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -18,7 +18,7 @@ BADFISH caña Graphite ELITE 10-32 g | $109.990 | Marcas > BADFISH | https://blu
 BADFISH caña GRAPHITE JIGGING - 200g | $69.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-jigging-200g/
 BADFISH caña GRAPHITE JIGGING LITE - 150 g | $69.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-jigging-lite-150-g/
 BADFISH caña Graphite Slow S562 30-300g | $79.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-graphite-slow-s562-30-300g/
-BADFISH Caña HIRAMASA Popping S85MH 2.7m | $169.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/
+BADFISH Caña HIRAMASA Popping S85MH 2.57m | $169.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/
 BADFISH Caña NIMBUS 106H 3.20 50-120g Baitcasting | $159.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/
 BADFISH Caña NIMBUS 110H 3.30 25-110g | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-110h-3-30-25-110g/
 BADFISH Caña NIMBUS 2000nss-110MH 3,06 m -8-40g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/
@@ -99,7 +99,6 @@ DAIWA Carrete EXCELER LT1000D | $139.990 | Carretes | https://bluefishing.cl/pro
 DAIWA Carrete EXCELER LT4000D-C | $139.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-exceler-lt4000d-c/
 DAIWA Carrete EXIST LT4000D | $999.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-exist-lt4000d/
 DAIWA CARRETE FUEGO LT 3000 | $129.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-fuego-lt-3000/
-DAIWA CARRETE FUEGO LT 5000D -C | $189.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-fuego-lt-5000d-c/
 DAIWA Carrete Revros lt 4000 | $99.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/
 DAIWA Carrete SALTIST MQ 6000D | $481.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-6000d/
 DAIWA Carrete SALTIST MQ 8000H | $525.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-8000d/
