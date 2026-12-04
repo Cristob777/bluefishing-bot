@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-03T09:08:25.585Z
+# Actualizado: 2026-12-04T16:01:54.045Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -157,7 +157,6 @@ MEIHO Caja de Señuelo REVERSIBLE 165 | $9.990 | Cajas | https://bluefishing.cl/
 MEIHO Caja de Señuelo REVERSIBLE D-86 BLACK | $5.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelo-reversible-d-86-black/
 MEIHO Caja de Señuelo RUNGUN CASE 1010W-1 RED | $10.990 | Cajas | https://bluefishing.cl/producto/caja-de-senuelo-rungun-case-1010w-1-red/
 MEIHO Caja de Señuelo SLIT FORM CASE J | $6.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelo-slit-form-case-j/
-MEIHO Caja de señuelos REVERSIBLE 180V | $9.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelos-reversible-180v/
 MEIHO Caja de señuelos VW 2010ND MType | $8.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelos-vw-2010nd-mtype/
 MEIHO Caja de señuelos VW-2010NDDM | $8.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelos-vw-2010nddm/
 SAKANA Anzuelo HIRAME HOOK | $4.990 | Anzuelos | https://bluefishing.cl/producto/sakana-anzuelo-hirame-hook/

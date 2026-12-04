@@ -5498,33 +5498,6 @@
     "source_hash": "33829516f3b1ed307e84a6988f8461e114897966c97174275cc001ee88200d09",
     "updated_at": "2026-11-17T17:27:04.111Z"
   },
-  "https://bluefishing.cl/producto/meiho-caja-de-senuelos-reversible-180v/": {
-    "product_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelos-reversible-180v/",
-    "product_name": "MEIHO Caja de señuelos REVERSIBLE 180V",
-    "product_type": "señuelo",
-    "brand": "MEIHO",
-    "price": "$9.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {},
-    "evidence": [],
-    "extraction_confidence": 0.2,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelos-reversible-180v/",
-    "source_hash": "891f571694397c787ddf3f86c47dcc66e8db1f3345c4ed4a457880b014168a34",
-    "updated_at": "2026-11-17T17:27:04.212Z"
-  },
   "https://bluefishing.cl/producto/meiho-caja-de-senuelos-vw-2010nd-mtype/": {
     "product_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelos-vw-2010nd-mtype/",
     "product_name": "MEIHO Caja de señuelos VW 2010ND MType",
