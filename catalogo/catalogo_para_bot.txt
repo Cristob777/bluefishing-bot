@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-08T19:36:05.418Z
+# Actualizado: 2026-12-09T22:31:07.141Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -98,12 +98,10 @@ DAIWA carrete BG MQ 8000D-H | $379.990 | Carretes | https://bluefishing.cl/produ
 DAIWA Carrete EXCELER LT1000D | $139.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-exceler-lt1000d/
 DAIWA Carrete EXCELER LT4000D-C | $139.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-exceler-lt4000d-c/
 DAIWA Carrete EXIST LT4000D | $999.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-exist-lt4000d/
-DAIWA CARRETE FUEGO LT 3000 | $129.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-fuego-lt-3000/
 DAIWA Carrete Revros lt 4000 | $99.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/
 DAIWA Carrete SALTIST MQ 6000D | $481.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-6000d/
 DAIWA Carrete SALTIST MQ 8000H | $525.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-8000d/
-DAIWA Señuelo SLZ-VERTICE R 125S SINKING | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125s-sinking/
-Daiwa Señuelo VERTICE R125S , 23g | $21.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-vertice-r125s-23g/
+Daiwa Señuelo SETUPPER 125S-DR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-125s-dr/
 DECOY Jighead SV-51 DELTA MAGIC HEAVY | $4.990 | Anzuelos | https://bluefishing.cl/producto/decoy-jighead-sv-51-delta-magic-heavy/
 FISHBITES Carnada BAG O´WORMS Bloodworm 2 Tiras | $12.990 | Señuelos > Carnada Artificial | https://bluefishing.cl/producto/fishbites-carnada-bag-oworms-bloodworm-2-tiras/
 FISHBITES Carnada BAG O´WORMS Bloodworm 3 Tiras | $12.990 | Señuelos > Carnada Artificial | https://bluefishing.cl/producto/fishbites-carnada-bag-oworms-bloodworm-3-tiras/
@@ -290,7 +288,6 @@ VARIVAS  VEP Shock Leader NYLON, 50mts | $9.990 | Lineas | https://bluefishing.c
 VARIVAS Ajing Master – Shock Leader | $11.990 | Lineas | https://bluefishing.cl/producto/varivas-ajing-master-shock-leader/
 VARIVAS AVANI CASTING PE SMP Hiramasa Tune X8 | $119.990 | Lineas | https://bluefishing.cl/producto/varivas-avani-casting-pe-smp-hiramasa-tune-x8/
 VARIVAS Ester AJING MASTER RED EYE | $13.990 | Lineas | https://bluefishing.cl/producto/varivas-ester-ajing-master-red-eye/
-VARIVAS Fluorocarbono Shock Leader 30m | $24.990 | Lineas > Fluorocarbono | https://bluefishing.cl/producto/varivas-fluorocarbono-shock-leader-30m/
 VARIVAS light Game SHOCK Leader | $13.990 | Lineas | https://bluefishing.cl/producto/varivas-light-game-shock-leader/
 VARIVAS Multi AVANI Casting PE X8 Max Power 300mts | $69.990 | Lineas | https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power/
 VARIVAS Multi AVANI Casting PE X8 Max Power 400mts | $69.990 | Lineas | https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power-400mts/
