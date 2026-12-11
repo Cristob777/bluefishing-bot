@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-09T22:31:07.141Z
+# Actualizado: 2026-12-11T00:18:06.504Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -101,7 +101,18 @@ DAIWA Carrete EXIST LT4000D | $999.990 | Carretes | https://bluefishing.cl/produ
 DAIWA Carrete Revros lt 4000 | $99.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/
 DAIWA Carrete SALTIST MQ 6000D | $481.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-6000d/
 DAIWA Carrete SALTIST MQ 8000H | $525.990 | Carretes | https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-8000d/
+DAIWA Señuelo BLINDBOLT 140F | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-blind-bolt-140/
+DAIWA Señuelo D-JERKBAIT SW112S | $21.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-d-jerkbait-sw112s/
+DAIWA Señuelo OVER DRIVE 120S | $19.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-over-drive-120s/
+Daiwa Señuelo SETUPPER 110S-DR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-110s-dr/
 Daiwa Señuelo SETUPPER 125S-DR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-125s-dr/
+Daiwa Señuelo SETUPPER LH125S-DR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-lh125s-dr/
+Daiwa Señuelo SHORELINE SHINER-Z SETUPPER 125SDR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-shoreline-shiner-z-setupper-125sdr/
+DAIWA Señuelo SLZ-VERTICE R 125F | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f/
+DAIWA Señuelo SLZ-VERTICE R 125F LI LI | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f-li-li/
+DAIWA Señuelo SLZ-VERTICE R 125S LI LI | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125s-sinking/
+Daiwa señuelo Vertice R 140S Sinking | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/
+Daiwa señuelo Vertice R 140S-LI LI | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-li-li/
 DECOY Jighead SV-51 DELTA MAGIC HEAVY | $4.990 | Anzuelos | https://bluefishing.cl/producto/decoy-jighead-sv-51-delta-magic-heavy/
 FISHBITES Carnada BAG O´WORMS Bloodworm 2 Tiras | $12.990 | Señuelos > Carnada Artificial | https://bluefishing.cl/producto/fishbites-carnada-bag-oworms-bloodworm-2-tiras/
 FISHBITES Carnada BAG O´WORMS Bloodworm 3 Tiras | $12.990 | Señuelos > Carnada Artificial | https://bluefishing.cl/producto/fishbites-carnada-bag-oworms-bloodworm-3-tiras/
@@ -319,7 +330,6 @@ XESTA vinilos AJING NEEDLE 3.2 | $4.193 | Señuelos | https://bluefishing.cl/pro
 XESTA vinilos VELVETSTAR 2.5g | $5.990 | Señuelos | https://bluefishing.cl/producto/xesta-vinilos-velvetstar-2-5g/
 XESTA vinilos VELVETSTAR 3.25g | $4.193 | Señuelos | https://bluefishing.cl/producto/xesta-vinilos-velvetstar-3-25g/
 YAMAGA BLANKS Ballistick 102MH TZ NANO | $599.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-ballistick-102mh-tz-nano/
-YAMAGA BLANKS Ballistick 106MMH | $599.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-ballistick-106mmh/
 YAMAGA BLANKS Blue Sniper 100M | $499.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100m/
 YAMAGA BLANKS Blue Sniper 100MH NANO | $549.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100mh-nano/
 YAMAGA BLANKS Caña BLUE SNIPER 100M-MH | $599.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-cana-blue-sniper-100m-mh/

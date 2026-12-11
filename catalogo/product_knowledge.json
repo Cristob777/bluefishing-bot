@@ -3741,6 +3741,145 @@
     "source_hash": "8fe69de5ed30a521c637cdf45e195fb6a93d01fe88c662284e5a549cdc63f032",
     "updated_at": "2026-11-17T17:26:58.263Z"
   },
+  "https://bluefishing.cl/producto/daiwa-senuelo-blind-bolt-140/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-blind-bolt-140/",
+    "product_name": "DAIWA Señuelo BLINDBOLT 140F",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla"
+    ],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "27g",
+      "action_type": "floating"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-blind-bolt-140/",
+    "source_hash": "a090cbc66dbb2170cb2a00faa7066afaf79297693e5f0773f05b0205b9655162",
+    "updated_at": "2026-12-11T00:18:06.676Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-d-jerkbait-sw112s/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-d-jerkbait-sw112s/",
+    "product_name": "DAIWA Señuelo D-JERKBAIT SW112S",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$21.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "2g",
+      "action_type": "sinking"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-d-jerkbait-sw112s/",
+    "source_hash": "5ae71ea0785d9bf8cc7849e05d8200a781fef56c4494352a104904329e88e704",
+    "updated_at": "2026-12-11T00:18:06.777Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-over-drive-120s/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-over-drive-120s/",
+    "product_name": "DAIWA Señuelo OVER DRIVE 120S",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$19.990",
+    "target_species": [
+      "atún",
+      "dorado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "45g",
+      "action_type": "sinking"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especie (descripción): atún, dorado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-over-drive-120s/",
+    "source_hash": "137dd9ace402908785ab1c618490ab9154136d4707effa55672a9b691b8ee724",
+    "updated_at": "2026-12-11T00:18:06.878Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-setupper-110s-dr/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-setupper-110s-dr/",
+    "product_name": "Daiwa Señuelo SETUPPER 110S-DR",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "6g",
+      "action_type": "sinking",
+      "lure_type": "minnow"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-setupper-110s-dr/",
+    "source_hash": "7c642f6f9bb467d76f4328b8299f201a29d4dc6738bf93ec20918a39533b15b5",
+    "updated_at": "2026-12-11T00:18:06.978Z"
+  },
   "https://bluefishing.cl/producto/daiwa-senuelo-setupper-125s-dr/": {
     "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-setupper-125s-dr/",
     "product_name": "Daiwa Señuelo SETUPPER 125S-DR",
@@ -3773,6 +3912,250 @@
     "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-setupper-125s-dr/",
     "source_hash": "45ef8b9cfb90dd33bb72c80dd6da158de8c92bbe126046853a7ce29ed0890ad1",
     "updated_at": "2026-12-09T22:31:07.585Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-setupper-lh125s-dr/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-setupper-lh125s-dr/",
+    "product_name": "Daiwa Señuelo SETUPPER LH125S-DR",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "26g",
+      "action_type": "sinking"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-setupper-lh125s-dr/",
+    "source_hash": "3597471de22d6ed89e59b2f0fac59eb8182624cee7ec8ca7a0d464e1e306ca40",
+    "updated_at": "2026-12-11T00:18:07.079Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-shoreline-shiner-z-setupper-125sdr/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-shoreline-shiner-z-setupper-125sdr/",
+    "product_name": "Daiwa Señuelo SHORELINE SHINER-Z SETUPPER 125SDR",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "5g",
+      "action_type": "sinking",
+      "lure_type": "minnow"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-shoreline-shiner-z-setupper-125sdr/",
+    "source_hash": "f0fddf77310d8d46b1214121c8cb26b58e3e678b46a826ae6dafde7314bf2355",
+    "updated_at": "2026-12-11T00:18:07.180Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f-li-li/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f-li-li/",
+    "product_name": "DAIWA Señuelo SLZ-VERTICE R 125F LI LI",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "5g",
+      "action_type": "floating"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f-li-li/",
+    "source_hash": "0bd3f046c8788b6bff0411d0bcced2ee698f2cb1ee9d64916cd50b3cd775037e",
+    "updated_at": "2026-12-11T00:18:07.381Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f/",
+    "product_name": "DAIWA Señuelo SLZ-VERTICE R 125F",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "5g",
+      "action_type": "floating"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f/",
+    "source_hash": "87c1b1a23f667b30f222b0d1508c2f2c9833c73e390f20c17e793a7f71c53602",
+    "updated_at": "2026-12-11T00:18:07.280Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125s-sinking/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125s-sinking/",
+    "product_name": "DAIWA Señuelo SLZ-VERTICE R 125S LI LI",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [
+      "corvina",
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "23g",
+      "action_type": "sinking"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especie (descripción): corvina, lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125s-sinking/",
+    "source_hash": "ab3378c1001893df7c3d1ce6116108cd7add71fd4ec92e81ad8ab9963c043080",
+    "updated_at": "2026-12-11T00:18:07.482Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-li-li/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-li-li/",
+    "product_name": "Daiwa señuelo Vertice R 140S-LI LI",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "5g",
+      "action_type": "sinking"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-li-li/",
+    "source_hash": "7e3d885e12cbf09c1562be1d35a4575020a9261c3421a69721592440f9052b91",
+    "updated_at": "2026-12-11T00:18:07.694Z"
+  },
+  "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/",
+    "product_name": "Daiwa señuelo Vertice R 140S Sinking",
+    "product_type": "señuelo",
+    "brand": "DAIWA",
+    "price": "$24.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "5g",
+      "action_type": "sinking"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/",
+    "source_hash": "c78e800bca175df15e23ed83644a1de10d8d20d0e27cce10bd78b22dcc3fd300",
+    "updated_at": "2026-12-11T00:18:07.582Z"
   },
   "https://bluefishing.cl/producto/decoy-jighead-sv-51-delta-magic-heavy/": {
     "product_url": "https://bluefishing.cl/producto/decoy-jighead-sv-51-delta-magic-heavy/",
@@ -10853,43 +11236,6 @@
     "source_url": "https://bluefishing.cl/producto/yamaga-blanks-ballistick-102mh-tz-nano/",
     "source_hash": "5a287cf0bd9c23f42e5cb39c682b996b6d3df251dab39753a5c7abea237113ef",
     "updated_at": "2026-11-17T17:27:20.744Z"
-  },
-  "https://bluefishing.cl/producto/yamaga-blanks-ballistick-106mmh/": {
-    "product_url": "https://bluefishing.cl/producto/yamaga-blanks-ballistick-106mmh/",
-    "product_name": "YAMAGA BLANKS Ballistick 106MMH",
-    "product_type": "caña",
-    "brand": "YAMAGA BLANKS",
-    "price": "$599.990",
-    "target_species": [
-      "corvina"
-    ],
-    "water_type": [
-      "mar"
-    ],
-    "fishing_position": [
-      "playa"
-    ],
-    "technique": [],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_grams": "190g"
-    },
-    "evidence": [
-      "Agua (categoría/nombre): mar",
-      "Especie (descripción): corvina",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.6,
-    "extraction_method": "heuristic",
-    "needs_review": false,
-    "review_reasons": [],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/yamaga-blanks-ballistick-106mmh/",
-    "source_hash": "41dfdabf3909022e43e14598904aa6f9bed76ce4dd56031b08b1f4a2cef01d36",
-    "updated_at": "2026-11-17T17:27:20.845Z"
   },
   "https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100m/": {
     "product_url": "https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100m/",
