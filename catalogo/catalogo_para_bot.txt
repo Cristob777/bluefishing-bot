@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-11T00:18:06.504Z
+# Actualizado: 2026-12-12T00:35:58.698Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -301,7 +301,6 @@ VARIVAS AVANI CASTING PE SMP Hiramasa Tune X8 | $119.990 | Lineas | https://blue
 VARIVAS Ester AJING MASTER RED EYE | $13.990 | Lineas | https://bluefishing.cl/producto/varivas-ester-ajing-master-red-eye/
 VARIVAS light Game SHOCK Leader | $13.990 | Lineas | https://bluefishing.cl/producto/varivas-light-game-shock-leader/
 VARIVAS Multi AVANI Casting PE X8 Max Power 300mts | $69.990 | Lineas | https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power/
-VARIVAS Multi AVANI Casting PE X8 Max Power 400mts | $69.990 | Lineas | https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power-400mts/
 VARIVAS Multi Avani Jigging PE X8 300mts | $79.990 | Lineas | https://bluefishing.cl/producto/varivas-multi-avani-jigging-pe-x8/
 VARIVAS Multi AVANI Shore MasterX8 200m | $49.990 | Lineas | https://bluefishing.cl/producto/varivas-multi-avani-shore-masterx8-200m/
 VARIVAS Multi PE X4 Marking 150 m | $19.990 | Lineas | https://bluefishing.cl/producto/varivas-multi-pe-x4-marking-150-m/

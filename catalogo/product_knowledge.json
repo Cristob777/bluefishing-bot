@@ -10251,35 +10251,6 @@
     "source_hash": "257cd0dc22bc096c2a000392826f24c4755353cf338401ef78bce7c5c8022939",
     "updated_at": "2026-11-17T17:27:17.720Z"
   },
-  "https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power-400mts/": {
-    "product_url": "https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power-400mts/",
-    "product_name": "VARIVAS Multi AVANI Casting PE X8 Max Power 400mts",
-    "product_type": "línea",
-    "brand": "VARIVAS",
-    "price": "$69.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [
-      "baitcasting"
-    ],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {},
-    "evidence": [
-      "Técnica (categoría/nombre + descripción): baitcasting"
-    ],
-    "extraction_confidence": 0.45,
-    "extraction_method": "heuristic",
-    "needs_review": false,
-    "review_reasons": [],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power-400mts/",
-    "source_hash": "a672b3616c58fdce4007a364404ed2680fe49427e782cadee372305a60f370d2",
-    "updated_at": "2026-11-17T17:27:17.922Z"
-  },
   "https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power/": {
     "product_url": "https://bluefishing.cl/producto/varivas-multi-avani-casting-pe-x8-max-power/",
     "product_name": "VARIVAS Multi AVANI Casting PE X8 Max Power 300mts",
