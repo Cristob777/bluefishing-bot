@@ -1929,6 +1929,117 @@
     "source_hash": "302b22c9c21355dc2fba411a6ea623b949d20765204021af82b5be25615cd36b",
     "updated_at": "2026-11-17T17:26:52.716Z"
   },
+  "https://bluefishing.cl/producto/badfish-carrete-pulse/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-carrete-pulse/",
+    "product_name": "BADFISH Carrete PULSE",
+    "product_type": "carrete",
+    "brand": "BADFISH",
+    "price": "$19.990",
+    "target_species": [],
+    "water_type": [],
+    "fishing_position": [],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "245g",
+      "size": "2000",
+      "gear_ratio": "5.2:1",
+      "max_drag_kg": "6"
+    },
+    "evidence": [
+      "Técnica (categoría/nombre + descripción): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.4,
+    "extraction_method": "heuristic",
+    "needs_review": true,
+    "review_reasons": [
+      "sin tipo de agua en la ficha"
+    ],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-carrete-pulse/",
+    "source_hash": "397c3f00953ca0da1becac53b804b73ca35287577aa4f652f429e2affe7a3feb",
+    "updated_at": "2026-12-15T03:45:38.043Z"
+  },
+  "https://bluefishing.cl/producto/badfish-carrete-vector/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-carrete-vector/",
+    "product_name": "BADFISH Carrete VECTOR",
+    "product_type": "carrete",
+    "brand": "BADFISH",
+    "price": "$22.990",
+    "target_species": [],
+    "water_type": [],
+    "fishing_position": [],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "340g",
+      "size": "4000",
+      "gear_ratio": "5.2:1",
+      "max_drag_kg": "11"
+    },
+    "evidence": [
+      "Técnica (categoría/nombre): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.4,
+    "extraction_method": "heuristic",
+    "needs_review": true,
+    "review_reasons": [
+      "sin tipo de agua en la ficha"
+    ],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-carrete-vector/",
+    "source_hash": "b80500f7167e02e4fb6b428d0ebb2fc261b2876108a246b1092f6cb32343a9dd",
+    "updated_at": "2026-12-15T03:45:38.145Z"
+  },
+  "https://bluefishing.cl/producto/badfish-carrete-x-pro/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-carrete-x-pro/",
+    "product_name": "BADFISH Carrete X-PRO",
+    "product_type": "carrete",
+    "brand": "BADFISH",
+    "price": "$32.990",
+    "target_species": [],
+    "water_type": [],
+    "fishing_position": [],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "141g",
+      "size": "2000",
+      "gear_ratio": "5.2:1",
+      "max_drag_kg": "6"
+    },
+    "evidence": [
+      "Técnica (categoría/nombre + descripción): spinning",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.4,
+    "extraction_method": "heuristic",
+    "needs_review": true,
+    "review_reasons": [
+      "sin tipo de agua en la ficha"
+    ],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-carrete-x-pro/",
+    "source_hash": "ebd2e3e1e55999b3da67291034983f33f80fb32c98d3b285689dec8264c1ff9b",
+    "updated_at": "2026-12-15T03:45:38.246Z"
+  },
   "https://bluefishing.cl/producto/badfish-chucao-assassin-5-9-gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-chucao-assassin-5-9-gr/",
     "product_name": "BADFISH Chucao ASSASSIN 5.9 gr",
@@ -2146,6 +2257,82 @@
     "source_url": "https://bluefishing.cl/producto/badfish-crazy-combat-40-50gr/",
     "source_hash": "aaf4a5126b7300f1855338a8e79d10893c65561510d050efaca781498fc2f681",
     "updated_at": "2026-11-17T17:26:53.322Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cucharilla-spinner-10-y-13gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cucharilla-spinner-10-y-13gr/",
+    "product_name": "BADFISH Cucharilla SPINNER 10 Y 13gr",
+    "product_type": "señuelo",
+    "brand": "BADFISH",
+    "price": "$4.990",
+    "target_species": [
+      "trucha"
+    ],
+    "water_type": [
+      "río"
+    ],
+    "fishing_position": [],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "13g"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): río",
+      "Técnica (descripción): spinning",
+      "Especie (descripción): trucha",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cucharilla-spinner-10-y-13gr/",
+    "source_hash": "495d4426a416b514629e3a2462e50d416417d85278081ed1d4503a8fe13bb67c",
+    "updated_at": "2026-12-15T03:45:38.347Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cucharilla-spinner-6-y-8gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cucharilla-spinner-6-y-8gr/",
+    "product_name": "BADFISH Cucharilla SPINNER 6 Y 8gr",
+    "product_type": "señuelo",
+    "brand": "BADFISH",
+    "price": "$3.590",
+    "target_species": [
+      "trucha"
+    ],
+    "water_type": [
+      "río"
+    ],
+    "fishing_position": [],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "8g"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): río",
+      "Técnica (descripción): spinning",
+      "Especie (descripción): trucha",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cucharilla-spinner-6-y-8gr/",
+    "source_hash": "88c3f6bbba4262417b05b1bf3508a0176c53d8c4e8a9e16835fa4780f124887c",
+    "updated_at": "2026-12-15T03:45:38.448Z"
   },
   "https://bluefishing.cl/producto/badfish-fluorocarbono-25m/": {
     "product_url": "https://bluefishing.cl/producto/badfish-fluorocarbono-25m/",
@@ -2383,6 +2570,31 @@
     "source_url": "https://bluefishing.cl/producto/badfish-jig-sardine-20-y-30-gr/",
     "source_hash": "ee7077ca49168fd7ce012890289c04e73a6b69958d956a3a4fe72a81c6a4b23b",
     "updated_at": "2026-11-17T17:26:54.029Z"
+  },
+  "https://bluefishing.cl/producto/badfish-linea-endurance-150mts-muticolor/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-linea-endurance-150mts-muticolor/",
+    "product_name": "BADFISH Linea ENDURANCE 150mts muticolor",
+    "product_type": "línea",
+    "brand": "BADFISH",
+    "price": "$7.990",
+    "target_species": [],
+    "water_type": [],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {},
+    "evidence": [],
+    "extraction_confidence": 0.2,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-linea-endurance-150mts-muticolor/",
+    "source_hash": "2e2ec99ccc2e3b10b334006c1a41e057c9a57af383ed9f02e87165371972e2cd",
+    "updated_at": "2026-12-15T03:45:38.549Z"
   },
   "https://bluefishing.cl/producto/badfish-linea-endurance-150mts-pink/": {
     "product_url": "https://bluefishing.cl/producto/badfish-linea-endurance-150mts-pink/",
@@ -8996,44 +9208,6 @@
     "source_hash": "7e889114d7e5aadf52869c18acb12fe17bf930fb7301d7ef2a27db3d5a04c6f8",
     "updated_at": "2026-11-17T17:27:14.093Z"
   },
-  "https://bluefishing.cl/producto/tsurinoya-cana-mystery-962mhs/": {
-    "product_url": "https://bluefishing.cl/producto/tsurinoya-cana-mystery-962mhs/",
-    "product_name": "TSURINOYA Caña MYSTERY 962MHS",
-    "product_type": "caña",
-    "brand": "TSURINOYA",
-    "price": "$99.990",
-    "target_species": [],
-    "water_type": [
-      "mar"
-    ],
-    "fishing_position": [],
-    "technique": [
-      "spinning"
-    ],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_range": "20-40g",
-      "length": "2.92m",
-      "power": "MH",
-      "rod_setup": "spinning"
-    },
-    "evidence": [
-      "Agua (categoría/nombre): mar",
-      "Técnica (categoría/nombre): spinning",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.6,
-    "extraction_method": "heuristic",
-    "needs_review": false,
-    "review_reasons": [],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/tsurinoya-cana-mystery-962mhs/",
-    "source_hash": "c69bf5929e1475393f2daaf5c45cfa9c0a97dfbccc15d21bd5c9fd57699d17a4",
-    "updated_at": "2026-11-17T17:27:14.193Z"
-  },
   "https://bluefishing.cl/producto/tsurinoya-cana-seriola-jigging-250-gr/": {
     "product_url": "https://bluefishing.cl/producto/tsurinoya-cana-seriola-jigging-250-gr/",
     "product_name": "TSURINOYA Caña Seriola Jigging, 250 gr",
@@ -11358,45 +11532,6 @@
     "source_url": "https://bluefishing.cl/producto/yamaga-blanks-cana-early-for-seabass-93m/",
     "source_hash": "3b23d284515b3ca2fefee1e066629c6a7c3db48c7b6b3560065a792c2c43a2e6",
     "updated_at": "2026-11-17T17:27:21.250Z"
-  },
-  "https://bluefishing.cl/producto/yamaga-blanks-cana-early-for-surf-103m/": {
-    "product_url": "https://bluefishing.cl/producto/yamaga-blanks-cana-early-for-surf-103m/",
-    "product_name": "YAMAGA BLANKS Caña Early for Surf 103M",
-    "product_type": "caña",
-    "brand": "YAMAGA BLANKS",
-    "price": "$379.990",
-    "target_species": [],
-    "water_type": [
-      "mar"
-    ],
-    "fishing_position": [
-      "playa"
-    ],
-    "technique": [
-      "spinning"
-    ],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_grams": "174g",
-      "power": "M",
-      "rod_setup": "surf"
-    },
-    "evidence": [
-      "Agua (categoría/nombre): mar",
-      "Técnica (categoría/nombre): spinning",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.6,
-    "extraction_method": "heuristic",
-    "needs_review": false,
-    "review_reasons": [],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/yamaga-blanks-cana-early-for-surf-103m/",
-    "source_hash": "ad1dce4083c9b0e8a8630a7c00ee02de197f90a944bc2c90dc0208379e431ede",
-    "updated_at": "2026-11-17T17:27:21.350Z"
   },
   "https://bluefishing.cl/producto/yamaga-blanks-cana-early-seawalk-taijigging-63m-jigging/": {
     "product_url": "https://bluefishing.cl/producto/yamaga-blanks-cana-early-seawalk-taijigging-63m-jigging/",

@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-13T22:55:21.572Z
+# Actualizado: 2026-12-15T03:45:37.861Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -49,12 +49,17 @@ BADFISH Caña SHORE CAST 3mts,  10-42gr | $49.990 | Marcas > BADFISH | https://b
 BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-60gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-60gr/
 BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-80gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/
 BADFISH caña Shore MASTER 20-80 g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-master-20-80-g/
+BADFISH Carrete PULSE | $19.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-carrete-pulse/
+BADFISH Carrete VECTOR | $22.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-carrete-vector/
+BADFISH Carrete X-PRO | $32.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-carrete-x-pro/
 BADFISH Chucao ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-chucao-assassin-5-9-gr/
 BADFISH Crank Assassin 3.5gr, Floating | $5.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-crank-assassin-3-5gr-floating/
 BADFISH Crank Assassin 3.5gr, Sinking | $5.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-crank-assassin-3-5gr-sinking/
 BADFISH Crank Assassin 8.2g | $5.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-crank-assassin-8-2g/
 BADFISH CRAZY COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-crazy-combat-20-30gr/
 BADFISH CRAZY COMBAT 40, 50gr | $2.690 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-crazy-combat-40-50gr/
+BADFISH Cucharilla SPINNER 10 Y 13gr | $4.990 | Señuelos | https://bluefishing.cl/producto/badfish-cucharilla-spinner-10-y-13gr/
+BADFISH Cucharilla SPINNER 6 Y 8gr | $3.590 | Señuelos | https://bluefishing.cl/producto/badfish-cucharilla-spinner-6-y-8gr/
 BADFISH FLUOROCARBONO-25m | $3.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-fluorocarbono-25m/
 BADFISH FLUOROCARBONO-50m | $7.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-fluorocarbono-50m/
 BADFISH Jig LITTLE COMBAT 10gr | $2.590 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-jig-little-combat-10gr/
@@ -62,6 +67,7 @@ BADFISH Jig LITTLE COMBAT 12gr | $2.590 | Señuelos > Jig | https://bluefishing.
 BADFISH Jig LITTLE COMBAT 5gr | $2.590 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-jig-little-combat-5gr/
 BADFISH Jig LITTLE COMBAT 7gr | $2.590 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-jig-little-combat-7gr/
 BADFISH Jig SARDINE 20 y 30 gr | $2.990 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-jig-sardine-20-y-30-gr/
+BADFISH Linea ENDURANCE 150mts muticolor | $7.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-linea-endurance-150mts-muticolor/
 BADFISH Linea ENDURANCE 150mts pink | $13.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-linea-endurance-150mts-pink/
 BADFISH Linea ENDURANCE 300mts muticolor | $15.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-linea-endurance-300mts-muticolor/
 BADFISH Linea ENDURANCE 300mts pink | $15.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-linea-endurance-300mts-pink/
@@ -264,7 +270,6 @@ TSURINOYA Bolso FISHING REEL BAG | $49.990 | Accesorios de Pesca | https://bluef
 TSURINOYA caballito Pied falconet 3,5gr | $4.990 | Señuelos > Señuelos Mar > METAL VIB | https://bluefishing.cl/producto/tsurinoya-caballito-pied-falconet-35gr/
 TSURINOYA Caña ELF AJING S752UL | $149.990 | Cañas | https://bluefishing.cl/producto/tsurinoya-cana-elf-ajing-s752ul/
 TSURINOYA Caña MYSTERY 902MHS | $89.990 | Cañas | https://bluefishing.cl/producto/tsurinoya-cana-mystery-902mhs/
-TSURINOYA Caña MYSTERY 962MHS | $99.990 | Cañas | https://bluefishing.cl/producto/tsurinoya-cana-mystery-962mhs/
 TSURINOYA Caña Seriola Jigging, 250 gr | $99.990 | Cañas | https://bluefishing.cl/producto/tsurinoya-cana-seriola-jigging-250-gr/
 TSURINOYA Carrete de pesca DARK WOLF DF-50L | $99.990 | Carretes > Baitcasting | https://bluefishing.cl/producto/tsurinoya-carrete-de-pesca-dark-wolf-df-50l/
 TSURINOYA Carrete METIS 1000 | $39.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-metis-1000/
@@ -333,7 +338,6 @@ YAMAGA BLANKS Blue Sniper 100M | $499.990 | Cañas | https://bluefishing.cl/prod
 YAMAGA BLANKS Blue Sniper 100MH NANO | $549.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100mh-nano/
 YAMAGA BLANKS Caña BLUE SNIPER 100M-MH | $599.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-cana-blue-sniper-100m-mh/
 YAMAGA BLANKS Caña EARLY for SeaBass 93M | $369.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-cana-early-for-seabass-93m/
-YAMAGA BLANKS Caña Early for Surf 103M | $379.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-cana-early-for-surf-103m/
 YAMAGA BLANKS Caña Early SeaWalk Taijigging 63M, Jigging | $489.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-cana-early-seawalk-taijigging-63m-jigging/
 Yamaga Blanks Early For Surf 109MMH | $469.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-early-for-surf-109mmh/
 ZENAQ Caña INQLUDE IS90-M7 – JAW BREAKER | $899.990 | Cañas | https://bluefishing.cl/producto/zenaq-cana-inqlude-is90-m7-jaw-breaker/
