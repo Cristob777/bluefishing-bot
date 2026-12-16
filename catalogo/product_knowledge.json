@@ -10907,6 +10907,50 @@
     "source_hash": "f0011fae0ba844e434da28d24c48d46b4b4300feeaa5284e31b996417560a4cb",
     "updated_at": "2026-11-17T17:27:19.435Z"
   },
+  "https://bluefishing.cl/producto/xesta-cana-runway-srf-10-3m/": {
+    "product_url": "https://bluefishing.cl/producto/xesta-cana-runway-srf-10-3m/",
+    "product_name": "XESTA Caña RUNWAY SRF 10.3M",
+    "product_type": "caña",
+    "brand": "XESTA",
+    "price": "$359.990",
+    "target_species": [
+      "lenguado"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "playa"
+    ],
+    "technique": [
+      "jigging",
+      "shore jigging"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "10-50g",
+      "length": "3m",
+      "rod_setup": "surf"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (categoría/nombre + descripción): jigging, shore jigging",
+      "Especie (descripción): lenguado",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/xesta-cana-runway-srf-10-3m/",
+    "source_hash": "771373e4af5739630f2e6e08bfd564a500910fa060a9e5ffb858eb3b726a7dca",
+    "updated_at": "2026-12-16T18:03:01.954Z"
+  },
   "https://bluefishing.cl/producto/xesta-jighead-black-star-head-diver-down-ex/": {
     "product_url": "https://bluefishing.cl/producto/xesta-jighead-black-star-head-diver-down-ex/",
     "product_name": "XESTA Jighead BLACK STAR HEAD Diver Down EX",
