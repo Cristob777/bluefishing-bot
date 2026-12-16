@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-15T03:45:37.861Z
+# Actualizado: 2026-12-16T02:58:53.400Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -166,7 +166,6 @@ MARIA Stickbait RAPIDO F160 | $29.990 | Marcas > MARIA | https://bluefishing.cl/
 MARIA Stickbait RAPIDO F190 | $32.990 | Marcas > MARIA | https://bluefishing.cl/producto/maria-stickbait-rapido-f190/
 MARIA Stickbait RAPIDO F230 | $34.990 | Marcas > MARIA | https://bluefishing.cl/producto/maria-stickbait-rapido-f230/
 MEIHO Caja de Señuelo BOUSUI CASE WG-1 RED | $19.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelo-bousui-case-wg-1-red/
-MEIHO Caja de Señuelo LURE GAME CASE J | $5.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelo-lure-game-case-j/
 MEIHO Caja de Señuelo QUATRO CASE J | $5.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelo-quatro-case-j/
 MEIHO Caja de Señuelo REVERSIBLE 165 | $9.990 | Cajas | https://bluefishing.cl/producto/caja-de-senuelo-reversible-165/
 MEIHO Caja de Señuelo REVERSIBLE D-86 BLACK | $5.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-senuelo-reversible-d-86-black/
@@ -321,7 +320,6 @@ VARIVAS shock leader BIG TROUT , 30m | $17.990 | Lineas | https://bluefishing.cl
 XESTA BLACK STAR EXTRA TUNED S69ULX-S | $399.990 | Cañas | https://bluefishing.cl/producto/xesta-cana-black-star-extra-tuned-s69ulx-s/
 XESTA Caña BLACK STAR EXTRA TUNED S58LX-S | $399.990 | Cañas | https://bluefishing.cl/producto/xesta-cana-black-star-extra-tuned-s58lx-s/
 XESTA Caña POWER PITCH STYLE S54-PPJ | $409.990 | Cañas | https://bluefishing.cl/producto/xesta-cana-power-pitch-style-s54-ppj/
-XESTA Caña RUNWAY SRF 10.3M | $359.990 | Cañas | https://bluefishing.cl/producto/xesta-cana-runway-srf-10-3m/
 XESTA Jighead BLACK STAR HEAD Diver Down EX | $5.990 | Anzuelos | https://bluefishing.cl/producto/xesta-jighead-black-star-head-diver-down-ex/
 XESTA Jighead BLACK STAR Touch Down | $4.193 | Anzuelos | https://bluefishing.cl/producto/xesta-jighead-black-star-touch-down/
 XESTA vinilo de pesca CREEPY HOG 2.5 | $7.990 | Señuelos | https://bluefishing.cl/producto/xesta-vinilo-de-pesca-creepy-hog-2-5/

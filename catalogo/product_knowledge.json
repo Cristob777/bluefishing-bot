@@ -5907,37 +5907,6 @@
     "source_hash": "9f29e806ce34a2d5a8312c89de16579929a0dcc88ae7a2d6aeedc3eef276c37a",
     "updated_at": "2026-11-17T17:27:03.505Z"
   },
-  "https://bluefishing.cl/producto/meiho-caja-de-senuelo-lure-game-case-j/": {
-    "product_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelo-lure-game-case-j/",
-    "product_name": "MEIHO Caja de Señuelo LURE GAME CASE J",
-    "product_type": "señuelo",
-    "brand": "MEIHO",
-    "price": "$5.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "lure_type": "jig"
-    },
-    "evidence": [
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.2,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelo-lure-game-case-j/",
-    "source_hash": "539fff6f14d8dbe6f858b31d56992f785a664e36f199e9e3378d39a653a4c620",
-    "updated_at": "2026-11-17T17:27:03.606Z"
-  },
   "https://bluefishing.cl/producto/meiho-caja-de-senuelo-quatro-case-j/": {
     "product_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelo-quatro-case-j/",
     "product_name": "MEIHO Caja de Señuelo QUATRO CASE J",
@@ -10937,50 +10906,6 @@
     "source_url": "https://bluefishing.cl/producto/xesta-cana-power-pitch-style-s54-ppj/",
     "source_hash": "f0011fae0ba844e434da28d24c48d46b4b4300feeaa5284e31b996417560a4cb",
     "updated_at": "2026-11-17T17:27:19.435Z"
-  },
-  "https://bluefishing.cl/producto/xesta-cana-runway-srf-10-3m/": {
-    "product_url": "https://bluefishing.cl/producto/xesta-cana-runway-srf-10-3m/",
-    "product_name": "XESTA Caña RUNWAY SRF 10.3M",
-    "product_type": "caña",
-    "brand": "XESTA",
-    "price": "$359.990",
-    "target_species": [
-      "lenguado"
-    ],
-    "water_type": [
-      "mar"
-    ],
-    "fishing_position": [
-      "orilla",
-      "playa"
-    ],
-    "technique": [
-      "jigging",
-      "shore jigging"
-    ],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_range": "10-50g",
-      "length": "3m",
-      "rod_setup": "surf"
-    },
-    "evidence": [
-      "Agua (categoría/nombre): mar",
-      "Técnica (categoría/nombre + descripción): jigging, shore jigging",
-      "Especie (descripción): lenguado",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.6,
-    "extraction_method": "heuristic",
-    "needs_review": false,
-    "review_reasons": [],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/xesta-cana-runway-srf-10-3m/",
-    "source_hash": "771373e4af5739630f2e6e08bfd564a500910fa060a9e5ffb858eb3b726a7dca",
-    "updated_at": "2026-11-17T17:27:19.534Z"
   },
   "https://bluefishing.cl/producto/xesta-jighead-black-star-head-diver-down-ex/": {
     "product_url": "https://bluefishing.cl/producto/xesta-jighead-black-star-head-diver-down-ex/",
