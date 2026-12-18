@@ -3769,42 +3769,6 @@
     "source_hash": "06fcacecd016e0a479e8751f4a52ad603260a0049c5d91c823f0802e2473d411",
     "updated_at": "2026-11-17T17:26:57.455Z"
   },
-  "https://bluefishing.cl/producto/daiwa-carrete-exceler-lt4000d-c/": {
-    "product_url": "https://bluefishing.cl/producto/daiwa-carrete-exceler-lt4000d-c/",
-    "product_name": "DAIWA Carrete EXCELER LT4000D-C",
-    "product_type": "carrete",
-    "brand": "DAIWA",
-    "price": "$139.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [
-      "spinning"
-    ],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_grams": "225g",
-      "gear_ratio": "5.2:1",
-      "max_drag_kg": "12"
-    },
-    "evidence": [
-      "Técnica (categoría/nombre): spinning",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.4,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/daiwa-carrete-exceler-lt4000d-c/",
-    "source_hash": "1de4dd4766987910ac54a8783ab7a41871e84fc4a171e8095ad0412c0ff3d88a",
-    "updated_at": "2026-11-17T17:26:57.556Z"
-  },
   "https://bluefishing.cl/producto/daiwa-carrete-exist-lt4000d/": {
     "product_url": "https://bluefishing.cl/producto/daiwa-carrete-exist-lt4000d/",
     "product_name": "DAIWA Carrete EXIST LT4000D",
