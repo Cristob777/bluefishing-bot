@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-18T13:58:30.134Z
+# Actualizado: 2026-12-19T13:20:04.983Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -331,7 +331,6 @@ XESTA vinilos AJING NEEDLE 2.2g | $4.193 | Señuelos | https://bluefishing.cl/pr
 XESTA vinilos AJING NEEDLE 3.2 | $4.193 | Señuelos | https://bluefishing.cl/producto/xesta-vinilos-ajing-needle-3-2/
 XESTA vinilos VELVETSTAR 2.5g | $5.990 | Señuelos | https://bluefishing.cl/producto/xesta-vinilos-velvetstar-2-5g/
 XESTA vinilos VELVETSTAR 3.25g | $4.193 | Señuelos | https://bluefishing.cl/producto/xesta-vinilos-velvetstar-3-25g/
-YAMAGA BLANKS Ballistick 102MH TZ NANO | $599.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-ballistick-102mh-tz-nano/
 YAMAGA BLANKS Blue Sniper 100M | $499.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100m/
 YAMAGA BLANKS Blue Sniper 100MH NANO | $549.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100mh-nano/
 YAMAGA BLANKS Caña BLUE SNIPER 100M-MH | $599.990 | Cañas | https://bluefishing.cl/producto/yamaga-blanks-cana-blue-sniper-100m-mh/

@@ -11281,40 +11281,6 @@
     "source_hash": "82fba3b42bc4f95e7c8e6298a32eab7d2b5cf417a455a6da42f02ceeb3b2dc5c",
     "updated_at": "2026-11-17T17:27:20.644Z"
   },
-  "https://bluefishing.cl/producto/yamaga-blanks-ballistick-102mh-tz-nano/": {
-    "product_url": "https://bluefishing.cl/producto/yamaga-blanks-ballistick-102mh-tz-nano/",
-    "product_name": "YAMAGA BLANKS Ballistick 102MH TZ NANO",
-    "product_type": "caña",
-    "brand": "YAMAGA BLANKS",
-    "price": "$599.990",
-    "target_species": [],
-    "water_type": [
-      "mar"
-    ],
-    "fishing_position": [],
-    "technique": [],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_range": "8-42g",
-      "length": "3.1m",
-      "power": "MH"
-    },
-    "evidence": [
-      "Agua (categoría/nombre): mar",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.6,
-    "extraction_method": "heuristic",
-    "needs_review": false,
-    "review_reasons": [],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/yamaga-blanks-ballistick-102mh-tz-nano/",
-    "source_hash": "5a287cf0bd9c23f42e5cb39c682b996b6d3df251dab39753a5c7abea237113ef",
-    "updated_at": "2026-11-17T17:27:20.744Z"
-  },
   "https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100m/": {
     "product_url": "https://bluefishing.cl/producto/yamaga-blanks-blue-sniper-100m/",
     "product_name": "YAMAGA BLANKS Blue Sniper 100M",
