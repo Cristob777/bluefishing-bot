@@ -5817,33 +5817,6 @@
     "source_hash": "705e790586e0fb435bedaf648daf140ba4d36ee1017345c189483424d63f12a2",
     "updated_at": "2026-11-17T17:27:04.815Z"
   },
-  "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-m/": {
-    "product_url": "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-m/",
-    "product_name": "SAKANA Caja de pesca LURE CASE M",
-    "product_type": "señuelo",
-    "brand": "unknown",
-    "price": "$2.490",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {},
-    "evidence": [],
-    "extraction_confidence": 0.2,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-m/",
-    "source_hash": "f7c3db9fcc9c1394fdd6bd53efa42bc02bca1150155ff24f9a1b5fd60184aa75",
-    "updated_at": "2026-11-17T17:27:04.916Z"
-  },
   "https://bluefishing.cl/producto/meiho-caja-de-senuelo-bousui-case-wg-1-red/": {
     "product_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelo-bousui-case-wg-1-red/",
     "product_name": "MEIHO Caja de Señuelo BOUSUI CASE WG-1 RED",
