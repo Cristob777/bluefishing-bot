@@ -3808,43 +3808,6 @@
     "source_hash": "c43564ca38bb0d69e29f619bc0ced30210dd51c9788edcf43507f9e236da0555",
     "updated_at": "2026-11-17T17:26:57.656Z"
   },
-  "https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/": {
-    "product_url": "https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/",
-    "product_name": "DAIWA Carrete Revros lt 4000",
-    "product_type": "carrete",
-    "brand": "DAIWA",
-    "price": "$99.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [
-      "spinning"
-    ],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {
-      "weight_grams": "270g",
-      "size": "4000",
-      "gear_ratio": "5.2:1",
-      "max_drag_kg": "12"
-    },
-    "evidence": [
-      "Técnica (categoría/nombre): spinning",
-      "Especificaciones técnicas extraídas de la ficha/nombre."
-    ],
-    "extraction_confidence": 0.4,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/daiwa-carrete-revros-lt-4000/",
-    "source_hash": "0e0f71bbdda9d7ffec9ed0f9f5e54dd313df5be87f4605eae4245943e5108bda",
-    "updated_at": "2026-11-17T17:26:57.961Z"
-  },
   "https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-6000d/": {
     "product_url": "https://bluefishing.cl/producto/daiwa-carrete-saltist-mq-6000d/",
     "product_name": "DAIWA Carrete SALTIST MQ 6000D",
@@ -5789,33 +5752,6 @@
     "source_url": "https://bluefishing.cl/producto/maria-stickbait-rapido-f230/",
     "source_hash": "1ef0cbe0cb1dd24415cbb8529cbf80261d969bd7440d1630c215b5326860e7d9",
     "updated_at": "2026-11-17T17:27:03.405Z"
-  },
-  "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-l/": {
-    "product_url": "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-l/",
-    "product_name": "SAKANA Caja de pesca LURE CASE L",
-    "product_type": "señuelo",
-    "brand": "unknown",
-    "price": "$2.990",
-    "target_species": [],
-    "water_type": [],
-    "fishing_position": [],
-    "technique": [],
-    "experience_level": "unknown",
-    "use_case": "",
-    "verified_notes": "",
-    "extra": {},
-    "evidence": [],
-    "extraction_confidence": 0.2,
-    "extraction_method": "heuristic",
-    "needs_review": true,
-    "review_reasons": [
-      "sin tipo de agua en la ficha"
-    ],
-    "source_origin": "woocommerce_api",
-    "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-l/",
-    "source_hash": "705e790586e0fb435bedaf648daf140ba4d36ee1017345c189483424d63f12a2",
-    "updated_at": "2026-11-17T17:27:04.815Z"
   },
   "https://bluefishing.cl/producto/meiho-caja-de-senuelo-bousui-case-wg-1-red/": {
     "product_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelo-bousui-case-wg-1-red/",
