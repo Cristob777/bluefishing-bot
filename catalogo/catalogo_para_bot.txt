@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-28T17:54:43.036Z
+# Actualizado: 2026-12-29T15:50:39.142Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -21,10 +21,11 @@ BADFISH caña Graphite Slow S562 30-300g | $79.990 | Marcas > BADFISH | https://
 BADFISH Caña HIRAMASA Popping S85MH 2.57m | $169.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-hiramasa-popping-s85mh-2-7m/
 BADFISH Caña NIMBUS 106H 3.20 50-120g Baitcasting | $159.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-106h-3-20-50-120g-baitcasting/
 BADFISH Caña NIMBUS 110H 3.30 25-110g | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-110h-3-30-25-110g/
-BADFISH Caña NIMBUS 2000nss-110MH 3,06 m -8-40g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/
-BADFISH Caña NIMBUS NSS-110MH 3,06m - 20-80 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/
-BADFISH Caña NIMBUS NSS-110MH 3,06m, 15-50 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100mh-315mt-15-50/
-BADFISH Caña NIMBUS NSS-110MH 3,06m, 15-60 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/
+BADFISH Caña NIMBUS 2000nss-100MH 3,06 m -8-40g | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/
+BADFISH Caña NIMBUS 3.30mt, 15-60gr | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-3-30mt-15-60gr/
+BADFISH Caña NIMBUS NSS-100MH 3,06m - 20-80 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/
+BADFISH Caña NIMBUS NSS-100MH 3,06m, 15-50 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100mh-315mt-15-50/
+BADFISH Caña NIMBUS NSS-100MH 3,06m, 15-60 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/
 BADFISH Caña NIMBUS NSS-96MH 2,90m, 20-60 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-60/
 BADFISH Caña NIMBUS NSS-96MH 2,90m, 20-80 | $129.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-80/
 BADFISH Caña NIMBUS profesional series 3.30 - 50-120g | $149.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-nimbus-professional-singature-3-30-50-120g/
@@ -45,6 +46,7 @@ BADFISH Caña SHORE CAST 2,7m, 15-50gr | $39.990 | Marcas > BADFISH | https://bl
 BADFISH Caña SHORE CAST 2,7m, 15-60gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-90mh-15-60gr/
 BADFISH Caña SHORE CAST 2,7m, 20-80gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-27m-20-80gr/
 BADFISH Caña SHORE CAST 2.1m 15-50gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-15-50gr/
+BADFISH Caña SHORE CAST 2.1m, 25-70gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-25-70gr/
 BADFISH Caña SHORE CAST 3mts,  10-42gr | $49.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-100m-10-42gr/
 BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-60gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-60gr/
 BADFISH Caña SHORE CAST SCS-96MH 2,90m, 20-80gr | $39.990 | Marcas > BADFISH | https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-96mh-290m-20-80gr/

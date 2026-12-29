@@ -385,8 +385,8 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/badfish-cana-blue-rock-s792m-hr-2-4m/",
-    "source_hash": "f8ae1e8493334437ed496f712f251a3694dd42c68c5a17340c22e68bade44264",
-    "updated_at": "2026-11-30T20:19:32.844Z"
+    "source_hash": "ab5559c0e35913b3feb808d095503df93443d8185e2db317aa4711e5429d1519",
+    "updated_at": "2026-12-29T15:50:39.277Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-blue-rock-singature-s792m-hr-2-4m/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-blue-rock-singature-s792m-hr-2-4m/",
@@ -752,9 +752,52 @@
     "source_hash": "4ec89770dd992296ea55ae4e2cfd73d0487ae7b63868f0fb1954431e80bec8c9",
     "updated_at": "2026-11-30T20:19:33.147Z"
   },
+  "https://bluefishing.cl/producto/badfish-cana-nimbus-3-30mt-15-60gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-3-30mt-15-60gr/",
+    "product_name": "BADFISH Caña NIMBUS 3.30mt, 15-60gr",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$149.990",
+    "target_species": [
+      "corvina",
+      "lenguado",
+      "róbalo"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [
+      "spinning"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "15-60g",
+      "length": "3.30m",
+      "power": "MH",
+      "rod_setup": "spinning"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): spinning",
+      "Especie (descripción): corvina, lenguado, róbalo",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-3-30mt-15-60gr/",
+    "source_hash": "203b18be6e96e290ad9c743b5d7a6dbc99a9a0d94bd151dba032d5c2157e3530",
+    "updated_at": "2026-12-29T15:50:39.478Z"
+  },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/",
-    "product_name": "BADFISH Caña NIMBUS NSS-110MH 3,06m, 15-60",
+    "product_name": "BADFISH Caña NIMBUS NSS-100MH 3,06m, 15-60",
     "product_type": "caña",
     "brand": "BADFISH",
     "price": "$129.990",
@@ -794,12 +837,12 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-15-60/",
-    "source_hash": "0d8757b822a74586f212643708c629264738c310f6ad19307857b5ebce196f23",
-    "updated_at": "2026-11-30T20:19:33.348Z"
+    "source_hash": "47fd730040132486a30ba62d115cdd01b0778eaef58da9c6cd474a625f1bd7dc",
+    "updated_at": "2026-12-29T15:50:39.780Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/",
-    "product_name": "BADFISH Caña NIMBUS NSS-110MH 3,06m | 20-80",
+    "product_name": "BADFISH Caña NIMBUS NSS-100MH 3,06m | 20-80",
     "product_type": "caña",
     "brand": "BADFISH",
     "price": "$129.990",
@@ -839,8 +882,8 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-110mh-306m-20-80/",
-    "source_hash": "effadec49d077f28baa59595b863c4ee55d3513e0a335f7d2bdf942c8bd690f5",
-    "updated_at": "2026-11-30T20:19:33.248Z"
+    "source_hash": "047b77b72ae2f524056b26af8102adc98e9275f379f6a9b15dee5a237d70d87d",
+    "updated_at": "2026-12-29T15:50:39.579Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-60/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-nss-96mh-290m-20-60/",
@@ -924,7 +967,7 @@
   },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/",
-    "product_name": "BADFISH Caña NIMBUS 2000nss-110MH 3,06 m |8-40g",
+    "product_name": "BADFISH Caña NIMBUS 2000nss-100MH 3,06 m |8-40g",
     "product_type": "caña",
     "brand": "BADFISH",
     "price": "$129.990",
@@ -957,12 +1000,12 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100m-315mt-8-40gr/",
-    "source_hash": "e994a1cf4442a83c57d9545342112f7828ccc2b832c80db2142298dae59bb17a",
-    "updated_at": "2026-11-28T16:14:18.868Z"
+    "source_hash": "536864e519bf362e4f61dd4f2063673e6f30e71100560502bcdb232a27080d61",
+    "updated_at": "2026-12-29T15:50:39.377Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100mh-315mt-15-50/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100mh-315mt-15-50/",
-    "product_name": "BADFISH Caña NIMBUS NSS-110MH 3,06m, 15-50",
+    "product_name": "BADFISH Caña NIMBUS NSS-100MH 3,06m, 15-50",
     "product_type": "caña",
     "brand": "BADFISH",
     "price": "$129.990",
@@ -995,8 +1038,8 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-100mh-315mt-15-50/",
-    "source_hash": "87911ff9cd7df7e7d14ec59fd12d08dc4c1d2154ee08bf632bb0c4d5b0d0b9e2",
-    "updated_at": "2026-11-28T16:14:18.968Z"
+    "source_hash": "2d8273a759852abd24a69a9afc0d436141d94455383ca6a4d0581c9211ba75a1",
+    "updated_at": "2026-12-29T15:50:39.679Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-110mh-330mt-40-100gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-nimbus-professional-series-nss-110mh-330mt-40-100gr/",
@@ -1635,6 +1678,48 @@
     "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-15-50gr/",
     "source_hash": "eaa80f4f6e3dc9531383b341c7f70866dcf17e875f1eb27851d819256b3792bd",
     "updated_at": "2026-11-27T17:30:11.808Z"
+  },
+  "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-25-70gr/": {
+    "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-25-70gr/",
+    "product_name": "BADFISH Caña SHORE CAST 2.1m, 25-70gr",
+    "product_type": "caña",
+    "brand": "BADFISH",
+    "price": "$39.990",
+    "target_species": [],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [
+      "orilla",
+      "roca",
+      "playa"
+    ],
+    "technique": [
+      "baitcasting"
+    ],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_range": "25-70g",
+      "length": "2.1m",
+      "power": "MH",
+      "rod_setup": "baitcasting"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Técnica (descripción): baitcasting",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70mh-25-70gr/",
+    "source_hash": "aec9daeebbcba46420100eb48b87d04a7c09084cba4c93d9e8e2b9c636bc4db5",
+    "updated_at": "2026-12-29T15:50:39.881Z"
   },
   "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70ml-10-30gr/": {
     "product_url": "https://bluefishing.cl/producto/badfish-cana-shore-cast-scs-70ml-10-30gr/",
