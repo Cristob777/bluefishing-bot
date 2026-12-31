@@ -3417,6 +3417,35 @@
     "source_hash": "2e743ea5ff0edc802f2ebf8c71e9b3bf0819386222b41f2e4d930147645109c7",
     "updated_at": "2026-11-17T17:26:56.347Z"
   },
+  "https://bluefishing.cl/producto/bkk-jighead-harpax-14-17-5-21-y-28-g/": {
+    "product_url": "https://bluefishing.cl/producto/bkk-jighead-harpax-14-17-5-21-y-28-g/",
+    "product_name": "BKK Jighead HARPAX 14, 17.5, 21 y 28 g",
+    "product_type": "anzuelo",
+    "brand": "BKK",
+    "price": "$6.990",
+    "target_species": [],
+    "water_type": [],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "28g"
+    },
+    "evidence": [
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.2,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/bkk-jighead-harpax-14-17-5-21-y-28-g/",
+    "source_hash": "7569709192e97b29b2ba17bf2e89c45282451878166eea21803ba9e6e1623c13",
+    "updated_at": "2026-12-31T15:23:22.705Z"
+  },
   "https://bluefishing.cl/producto/bkk-jighead-silent-chaser-harpax-darting-lrf/": {
     "product_url": "https://bluefishing.cl/producto/bkk-jighead-silent-chaser-harpax-darting-lrf/",
     "product_name": "BKK Jighead SILENT CHASER Harpax Darting LRF",
@@ -4348,9 +4377,9 @@
     "source_hash": "7e3d885e12cbf09c1562be1d35a4575020a9261c3421a69721592440f9052b91",
     "updated_at": "2026-12-11T00:18:07.694Z"
   },
-  "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/": {
-    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/",
-    "product_name": "Daiwa señuelo Vertice R 140S Sinking",
+  "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r125s-23g/": {
+    "product_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r125s-23g/",
+    "product_name": "Daiwa Señuelo VERTICE R125S , 23g",
     "product_type": "señuelo",
     "brand": "DAIWA",
     "price": "$24.990",
@@ -4364,7 +4393,7 @@
     "use_case": "",
     "verified_notes": "",
     "extra": {
-      "weight_grams": "5g",
+      "weight_grams": "23g",
       "action_type": "sinking"
     },
     "evidence": [
@@ -4377,9 +4406,9 @@
     "review_reasons": [],
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
-    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/",
-    "source_hash": "c78e800bca175df15e23ed83644a1de10d8d20d0e27cce10bd78b22dcc3fd300",
-    "updated_at": "2026-12-11T00:18:07.582Z"
+    "source_url": "https://bluefishing.cl/producto/daiwa-senuelo-vertice-r125s-23g/",
+    "source_hash": "656b7b8f8e2868cf0bed334ef7ced9bb23b4ff88b8835a0382f3a6c95b180a7d",
+    "updated_at": "2026-12-31T15:23:22.807Z"
   },
   "https://bluefishing.cl/producto/decoy-jighead-sv-51-delta-magic-heavy/": {
     "product_url": "https://bluefishing.cl/producto/decoy-jighead-sv-51-delta-magic-heavy/",
@@ -5864,6 +5893,33 @@
     "source_url": "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-l/",
     "source_hash": "705e790586e0fb435bedaf648daf140ba4d36ee1017345c189483424d63f12a2",
     "updated_at": "2026-12-23T14:57:25.377Z"
+  },
+  "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-m/": {
+    "product_url": "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-m/",
+    "product_name": "SAKANA Caja de pesca LURE CASE M",
+    "product_type": "señuelo",
+    "brand": "unknown",
+    "price": "$2.490",
+    "target_species": [],
+    "water_type": [],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {},
+    "evidence": [],
+    "extraction_confidence": 0.2,
+    "extraction_method": "heuristic",
+    "needs_review": true,
+    "review_reasons": [
+      "sin tipo de agua en la ficha"
+    ],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-m/",
+    "source_hash": "f7c3db9fcc9c1394fdd6bd53efa42bc02bca1150155ff24f9a1b5fd60184aa75",
+    "updated_at": "2026-12-31T15:23:22.908Z"
   },
   "https://bluefishing.cl/producto/meiho-caja-de-senuelo-bousui-case-wg-1-red/": {
     "product_url": "https://bluefishing.cl/producto/meiho-caja-de-senuelo-bousui-case-wg-1-red/",
@@ -9405,6 +9461,43 @@
     "source_hash": "0db1e3162294de0aab266ba006977c5b7704a488cdf9c02a852e4dadea9f4c01",
     "updated_at": "2026-11-17T17:27:14.796Z"
   },
+  "https://bluefishing.cl/producto/tsurinoya-metal-vib-cilus-23g/": {
+    "product_url": "https://bluefishing.cl/producto/tsurinoya-metal-vib-cilus-23g/",
+    "product_name": "TSURINOYA Metal ViB CILUS 23g",
+    "product_type": "señuelo",
+    "brand": "TSURINOYA",
+    "price": "$7.990",
+    "target_species": [
+      "corvina",
+      "lenguado",
+      "salmón"
+    ],
+    "water_type": [
+      "mar"
+    ],
+    "fishing_position": [],
+    "technique": [],
+    "experience_level": "unknown",
+    "use_case": "",
+    "verified_notes": "",
+    "extra": {
+      "weight_grams": "23g"
+    },
+    "evidence": [
+      "Agua (categoría/nombre): mar",
+      "Especie (categoría/nombre + descripción): corvina, lenguado, salmón",
+      "Especificaciones técnicas extraídas de la ficha/nombre."
+    ],
+    "extraction_confidence": 0.6,
+    "extraction_method": "heuristic",
+    "needs_review": false,
+    "review_reasons": [],
+    "source_origin": "woocommerce_api",
+    "knowledge_version": 2,
+    "source_url": "https://bluefishing.cl/producto/tsurinoya-metal-vib-cilus-23g/",
+    "source_hash": "93a3d499288a23967f829883f8ac3b107a5d588e4e6bf43328db6bb29a149cf8",
+    "updated_at": "2026-12-31T15:23:23.011Z"
+  },
   "https://bluefishing.cl/producto/tsurinoya-metal-vib-cilus-35g/": {
     "product_url": "https://bluefishing.cl/producto/tsurinoya-metal-vib-cilus-35g/",
     "product_name": "TSURINOYA Metal Vib CILUS 35g",
@@ -10471,8 +10564,8 @@
     "source_origin": "woocommerce_api",
     "knowledge_version": 2,
     "source_url": "https://bluefishing.cl/producto/varivas-multi-avani-shore-masterx8-200m/",
-    "source_hash": "27fde296e734754776a3192df6a0c2eb51e7f7040976026cf3c355040f5216fe",
-    "updated_at": "2026-11-17T17:27:18.125Z"
+    "source_hash": "c6229b6a14458b140c6be9da592e22c7fecd76ce2419b753e943569df2101b35",
+    "updated_at": "2026-12-31T15:23:23.112Z"
   },
   "https://bluefishing.cl/producto/varivas-multi-pe-x4-marking-150-m/": {
     "product_url": "https://bluefishing.cl/producto/varivas-multi-pe-x4-marking-150-m/",

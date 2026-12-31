@@ -1,7 +1,7 @@
 # Catálogo Bluefishing.cl
 # Formato: Nombre | Precio | Categoría | URL
 # Fuente automática: woocommerce_store_api
-# Actualizado: 2026-12-30T15:16:34.402Z
+# Actualizado: 2026-12-31T15:23:22.528Z
 APIA Metal vib Uprizing 59  12 g | $18.990 | Señuelos | https://bluefishing.cl/producto/apia-metal-vib-uprizing-59-12-g/
 BADFISH Bagre ASSASSIN 5.9 gr | $5.990 | Señuelos | https://bluefishing.cl/producto/badfish-bagre-assassin-5-9-gr/
 BADFISH BIG COMBAT 20, 30gr | $2.190 | Señuelos > Jig | https://bluefishing.cl/producto/badfish-big-combat-20-30gr/
@@ -93,6 +93,7 @@ BKK Anzuelo BKK Harpax Stinger | $5.990 | Anzuelos | https://bluefishing.cl/prod
 BKK Anzuelo Inline Lone Diablo | $7.990 | Anzuelos | https://bluefishing.cl/producto/bkk-anzuelo-inline-lone-diablo/
 BKK Anzuelos IMP | $2.990 | Anzuelos > Anzuelo | https://bluefishing.cl/producto/bkk-anzuelos-imp/
 BKK BASILISK Anzuelo Para Vinilos | $3.990 | Anzuelos > Anzuelo | https://bluefishing.cl/producto/bkk-basilisk-anzuelo-para-vinilos/
+BKK Jighead HARPAX 14, 17.5, 21 y 28 g | $6.990 | Anzuelos | https://bluefishing.cl/producto/bkk-jighead-harpax-14-17-5-21-y-28-g/
 BKK Jighead SILENT CHASER Harpax Darting LRF | $5.990 | Anzuelos | https://bluefishing.cl/producto/bkk-jighead-silent-chaser-harpax-darting-lrf/
 BKK Solid Core Assist Cord | $7.990 | Anzuelos | https://bluefishing.cl/producto/bkk-solid-core-assist-cord/
 BKK Triples Fangs-63 UA | $7.990 | Anzuelos | https://bluefishing.cl/producto/bkk-triples-fangs-63-ua/
@@ -112,13 +113,13 @@ DAIWA Señuelo D-JERKBAIT SW112S | $21.990 | Marcas > DAIWA | https://bluefishin
 DAIWA Señuelo OVER DRIVE 120S | $19.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-over-drive-120s/
 Daiwa Señuelo SETUPPER 110S-DR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-110s-dr/
 Daiwa Señuelo SETUPPER 125S-DR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-125s-dr/
-Daiwa Señuelo SETUPPER LH125S-DR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-lh125s-dr/
+Daiwa Señuelo SETUPPER LH125S-DR | $24.900 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-setupper-lh125s-dr/
 Daiwa Señuelo SHORELINE SHINER-Z SETUPPER 125SDR | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-shoreline-shiner-z-setupper-125sdr/
 DAIWA Señuelo SLZ-VERTICE R 125F | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f/
 DAIWA Señuelo SLZ-VERTICE R 125F LI LI | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125f-li-li/
 DAIWA Señuelo SLZ-VERTICE R 125S LI LI | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-slz-vertice-r-125s-sinking/
-Daiwa señuelo Vertice R 140S Sinking | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-sinking/
 Daiwa señuelo Vertice R 140S-LI LI | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-vertice-r-140s-li-li/
+Daiwa Señuelo VERTICE R125S , 23g | $24.990 | Marcas > DAIWA | https://bluefishing.cl/producto/daiwa-senuelo-vertice-r125s-23g/
 DECOY Jighead SV-51 DELTA MAGIC HEAVY | $4.990 | Anzuelos | https://bluefishing.cl/producto/decoy-jighead-sv-51-delta-magic-heavy/
 FISHBITES Carnada BAG O´WORMS Bloodworm 2 Tiras | $12.990 | Señuelos > Carnada Artificial | https://bluefishing.cl/producto/fishbites-carnada-bag-oworms-bloodworm-2-tiras/
 FISHBITES Carnada BAG O´WORMS Bloodworm 3 Tiras | $12.990 | Señuelos > Carnada Artificial | https://bluefishing.cl/producto/fishbites-carnada-bag-oworms-bloodworm-3-tiras/
@@ -177,6 +178,7 @@ SAKANA Anzuelo HIRAME HOOK | $4.990 | Anzuelos | https://bluefishing.cl/producto
 SAKANA BEACH RUNNER 100gr y 120gr | $9.990 | Señuelos > Jig | https://bluefishing.cl/producto/sakana-beach-runner-100gr-y-120gr/
 SAKANA BEACH RUNNER 60gr y 80gr | $7.990 | Señuelos > Jig | https://bluefishing.cl/producto/sakana-beach-runner-60gr-y-80gr/
 SAKANA Caja de pesca LURE CASE L | $2.990 | Cajas | https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-l/
+SAKANA Caja de pesca LURE CASE M | $2.490 | Accesorios de Pesca | https://bluefishing.cl/producto/meiho-caja-de-pesca-lure-case-m/
 SAKANA FLASH DIVE 125S - SINKING | $13.990 | Señuelos | https://bluefishing.cl/producto/sakana-flash-dive-125s-sinking/
 SAKANA FLASH Z  135F, Floating | $13.990 | Señuelos | https://bluefishing.cl/producto/sakana-flash-z-135f-floating/
 SAKANA FLASH Z  135S, SINKING | $13.990 | Señuelos | https://bluefishing.cl/producto/sakana-flash-z-135s/
@@ -274,6 +276,7 @@ TSURINOYA Carrete METIS 1000 | $39.990 | Carretes | https://bluefishing.cl/produ
 TSURINOYA Carrete METIS 2000 | $44.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-metis-2000/
 TSURINOYA Carrete METIS 4000 | $44.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-metis-4000/
 TSURINOYA Carrete NANO 4000-5000 | $59.990 | Carretes | https://bluefishing.cl/producto/tsurinoya-carrete-nano-4000-5000/
+TSURINOYA Metal ViB CILUS 23g | $7.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-metal-vib-cilus-23g/
 TSURINOYA Metal Vib CILUS 35g | $8.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-metal-vib-cilus-35g/
 TSURINOYA Metal Vib VECTOR 35gr | $8.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-metal-vib-vector-35gr/
 TSURINOYA Señuelo AIRAZOR  – DW208 | $7.990 | Señuelos | https://bluefishing.cl/producto/tsurinoya-senuelo-dw208/
